@@ -11981,6 +11981,22 @@
       "name": "Turkey politics"
     },
     {
+      "id": "info:item:world:global:2026-11-29-002",
+      "type": "item",
+      "date": "2026-11-29",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school"
+    },
+    {
+      "id": "info:entity:organization:National Unity Government (NUG)",
+      "type": "organization",
+      "name": "National Unity Government (NUG)"
+    },
+    {
+      "id": "taxonomy/misc/regions:myanmar",
+      "type": "taxonomy",
+      "name": "regions:myanmar"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -53846,6 +53862,81 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:entity:region:Myanmar",
+      "relation": "Location of the reported military strikes and broader civil conflict"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:entity:organization:Myanmar military (Tatmadaw)",
+      "relation": "Actor accused of carrying out the air strikes"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:entity:organization:International Court of Justice (ICJ)",
+      "relation": "Court that found Myanmar guilty of genocide against the Rohingya"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:entity:organization:National Unity Government (NUG)",
+      "relation": "Exiled opposition body reporting civilian casualties and resistance activity"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:entity:event:2021 Myanmar coup",
+      "relation": "Event that triggered the current civil war and military crackdown"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:item:world:global:2026-11-28-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:item:world:global:2026-11-25-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "info:item:world:global:2026-11-25-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/misc/regions:myanmar",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/misc/topics:geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-11-29-002",
+      "target": "taxonomy/misc/categories:policy",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -60449,7 +60540,25 @@
     },
     {
       "source": "info:entity:event:2021 Myanmar coup",
+      "target": "info:entity:organization:International Court of Justice (ICJ)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:2021 Myanmar coup",
       "target": "info:entity:organization:Myanmar military (Tatmadaw)",
+      "relation": "co-occurs",
+      "weight": "2"
+    },
+    {
+      "source": "info:entity:event:2021 Myanmar coup",
+      "target": "info:entity:organization:National Unity Government (NUG)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:2021 Myanmar coup",
+      "target": "info:entity:region:Myanmar",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -66035,6 +66144,18 @@
     },
     {
       "source": "info:entity:organization:International Court of Justice (ICJ)",
+      "target": "info:entity:organization:Myanmar military (Tatmadaw)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:International Court of Justice (ICJ)",
+      "target": "info:entity:organization:National Unity Government (NUG)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:International Court of Justice (ICJ)",
       "target": "info:entity:organization:OpenAI",
       "relation": "co-occurs",
       "weight": "1"
@@ -66042,6 +66163,12 @@
     {
       "source": "info:entity:organization:International Court of Justice (ICJ)",
       "target": "info:entity:person:Arsalan Suleman",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:International Court of Justice (ICJ)",
+      "target": "info:entity:region:Myanmar",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -67253,7 +67380,19 @@
     },
     {
       "source": "info:entity:organization:Myanmar military (Tatmadaw)",
+      "target": "info:entity:organization:National Unity Government (NUG)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Myanmar military (Tatmadaw)",
       "target": "info:entity:person:Zaw Min",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Myanmar military (Tatmadaw)",
+      "target": "info:entity:region:Myanmar",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -67716,6 +67855,12 @@
     {
       "source": "info:entity:organization:National Transportation Safety Board (NTSB)",
       "target": "info:entity:person:Pablo Rojas",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:National Unity Government (NUG)",
+      "target": "info:entity:region:Myanmar",
       "relation": "co-occurs",
       "weight": "1"
     },

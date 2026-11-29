@@ -1,7 +1,7 @@
 ---
 node: "industry"
 layer: category
-item_count: 429
+item_count: 430
 ---
 
 # industry
@@ -21,6 +21,7 @@ item_count: 429
 
 ## Items
 
+- 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
 - 2026-11-28 · [[2026-11-28-002-turkish-officials-destroyed-pro-opposition-tv-channel]] — Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
 - 2026-11-25 · [[2026-11-25-001-us-attorney-general-dodges-questions-about-nvidia]] — US Attorney General Dodges Questions About Nvidia Investigation
 - 2026-11-25 · [[2026-11-25-003-indian-government-has-lost-the-plot-says-cockroach-leader]] — Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight

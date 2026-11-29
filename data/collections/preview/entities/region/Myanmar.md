@@ -1,7 +1,7 @@
 ---
 name: "Myanmar"
 entity_type: region
-backlink_count: 24
+backlink_count: 25
 ---
 
 # Myanmar
@@ -10,6 +10,7 @@ backlink_count: 24
 
 ## Referenced by
 
+- 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
 - 2026-11-07 · [[2026-11-07-005-alysis-code]] — Alysis Code
 - 2026-11-03 · [[2026-11-03-007-looper]] — Looper
 - 2026-11-01 · [[2026-11-01-007-clawsgo-science]] — ClawsGO Science
