@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:13:42+00:00",
+  "generated_at": "2026-11-30T01:34:53+00:00",
   "per_day_provider_model": {
     "2026-08-17": {
       "groq": {
@@ -5054,6 +5054,54 @@
           "tokens": 0
         }
       }
+    },
+    "2026-11-30": {
+      "openrouter": {
+        "cohere/north-mini-code:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "nvidia/nemotron-3-super-120b-a12b:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "poolside/laguna-s-2.1:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "poolside/laguna-xs-2.1:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "openrouter/free": {
+          "calls": 7,
+          "ok": 2,
+          "errors": 5,
+          "tokens": 4188
+        }
+      },
+      "groq": {
+        "openai/gpt-oss-120b": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "openai/gpt-oss-20b": {
+          "calls": 2,
+          "ok": 1,
+          "errors": 1,
+          "tokens": 9205
+        }
+      }
     }
   },
   "errors_by_day": {
@@ -5554,6 +5602,13 @@
       "HTTP 429": 10,
       "HTTP 413": 2,
       "network": 3
+    },
+    "2026-11-30": {
+      "HTTP 404": 4,
+      "HTTP 400": 1,
+      "network": 3,
+      "HTTP 413": 1,
+      "HTTP 429": 2
     }
   }
 }
