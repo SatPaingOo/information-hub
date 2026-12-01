@@ -1,7 +1,7 @@
 ---
 node: "AI Governance"
 layer: misc
-item_count: 7
+item_count: 8
 ---
 
 # AI Governance
@@ -15,6 +15,7 @@ item_count: 7
 
 ## Items
 
+- 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-22 · [[2026-11-22-003-fbi-reportedly-investigating-apparent-hack-of-its-criminal]] — FBI reportedly investigating apparent hack of its criminal database
 - 2026-11-13 · [[2026-11-13-001-ex-nvidia-ceo-jensen-huang-summoned-to-testify-before]] — Ex-Nvidia CEO Jensen Huang summoned to testify before Congress about affair with alleged Chinese spy
 - 2026-11-12 · [[2026-11-12-003-russia-ukraine-talks-turn-to-post-war-security-but-end]] — Russia-Ukraine talks turn to post-war security but end without breakthrough

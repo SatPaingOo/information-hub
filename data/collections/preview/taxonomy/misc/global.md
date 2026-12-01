@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 648
+item_count: 649
 ---
 
 # Global
@@ -25,6 +25,7 @@ item_count: 648
 
 ## Items
 
+- 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
 - 2026-11-28 · [[2026-11-28-002-turkish-officials-destroyed-pro-opposition-tv-channel]] — Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
 - 2026-11-25 · [[2026-11-25-001-us-attorney-general-dodges-questions-about-nvidia]] — US Attorney General Dodges Questions About Nvidia Investigation

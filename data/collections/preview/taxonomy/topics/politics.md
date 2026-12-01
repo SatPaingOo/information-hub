@@ -1,7 +1,7 @@
 ---
 node: "politics"
 layer: topic
-item_count: 221
+item_count: 222
 ---
 
 # politics
@@ -17,6 +17,7 @@ item_count: 221
 
 ## Items
 
+- 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-21 · [[2026-11-21-003-uk-to-explore-even-closer-ties-with-eu-after-agreeing-deal]] — UK to explore even closer ties with EU after agreeing deal, says Burnham
 - 2026-11-19 · [[2026-11-19-006-google-rejects-uk-request-for-russell-brand-youtube-video]] — Google rejects UK request for Russell Brand YouTube video to be removed, sources say
 - 2026-11-18 · [[2026-11-18-004-burnham-promises-to-move-quickly-on-neets-report]] — Burnham promises to 'move quickly' on Neets report
