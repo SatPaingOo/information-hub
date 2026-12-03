@@ -12018,6 +12018,17 @@
       "name": "International policy"
     },
     {
+      "id": "info:item:products:global:2026-12-03-002",
+      "type": "item",
+      "date": "2026-12-03",
+      "title": "siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing"
+    },
+    {
+      "id": "info:entity:product:siliXon",
+      "type": "product",
+      "name": "siliXon"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54023,6 +54034,66 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:entity:company:OpenAI",
+      "relation": "provides underlying LLM technology"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:entity:company:Anthropic",
+      "relation": "provides underlying LLM technology"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:entity:model:ChatGPT",
+      "relation": "used for natural language design interface"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:entity:model:Claude",
+      "relation": "used for natural language design interface"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:entity:product:siliXon",
+      "relation": "subject of the briefing"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:item:products:global:2026-11-18-006",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "info:item:products:global:2026-11-17-006",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "taxonomy/topic/products",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "taxonomy/category/product",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "taxonomy/topic/products",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:products:global:2026-12-03-002",
+      "target": "taxonomy/misc/AI",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -54436,7 +54507,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:company:OpenAI",
       "relation": "co-occurs",
-      "weight": "97"
+      "weight": "98"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -54602,6 +54673,12 @@
     },
     {
       "source": "info:entity:company:Anthropic",
+      "target": "info:entity:model:ChatGPT",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
       "target": "info:entity:model:ChatGPT Images 2.5",
       "relation": "co-occurs",
       "weight": "1"
@@ -54610,7 +54687,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:model:Claude",
       "relation": "co-occurs",
-      "weight": "5"
+      "weight": "6"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -55287,6 +55364,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:product:Zero Wire",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:product:siliXon",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56914,7 +56997,7 @@
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:model:ChatGPT",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:company:OpenAI",
@@ -56926,7 +57009,7 @@
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:model:Claude",
       "relation": "co-occurs",
-      "weight": "4"
+      "weight": "5"
     },
     {
       "source": "info:entity:company:OpenAI",
@@ -58113,6 +58196,12 @@
     {
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:product:Zero Wire",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
+      "target": "info:entity:product:siliXon",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -61244,7 +61333,19 @@
     },
     {
       "source": "info:entity:model:ChatGPT",
+      "target": "info:entity:model:Claude",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:ChatGPT",
       "target": "info:entity:product:Never Boring AI",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:ChatGPT",
+      "target": "info:entity:product:siliXon",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -61311,6 +61412,12 @@
     {
       "source": "info:entity:model:Claude",
       "target": "info:entity:product:Kit",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:product:siliXon",
       "relation": "co-occurs",
       "weight": "1"
     },

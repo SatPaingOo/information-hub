@@ -1,7 +1,7 @@
 ---
 name: "OpenAI"
 entity_type: company
-backlink_count: 205
+backlink_count: 206
 ---
 
 # OpenAI
@@ -10,6 +10,7 @@ backlink_count: 205
 
 ## Referenced by
 
+- 2026-12-03 · [[2026-12-03-002-silixon-bridging-the-gap-between-llm-reasoning-and]] — siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-21 · [[2026-11-21-002-in-a-year-of-ai-solving-maths-problems-anthropic-may-have]] — In a year of AI solving maths problems, Anthropic may have just solved the biggest
 - 2026-11-19 · [[2026-11-19-001-myanmar-faces-historic-genocide-verdict-at-un-court-over]] — Myanmar faces historic genocide verdict at UN court over Rohingya massacres
