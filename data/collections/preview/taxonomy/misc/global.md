@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 650
+item_count: 651
 ---
 
 # Global
@@ -25,6 +25,7 @@ item_count: 650
 
 ## Items
 
+- 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-12-03 · [[2026-12-03-002-silixon-bridging-the-gap-between-llm-reasoning-and]] — siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school

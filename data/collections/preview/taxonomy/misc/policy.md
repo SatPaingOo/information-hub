@@ -1,7 +1,7 @@
 ---
 node: "Policy"
 layer: misc
-item_count: 519
+item_count: 520
 ---
 
 # Policy
@@ -17,6 +17,7 @@ item_count: 519
 
 ## Items
 
+- 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
 - 2026-11-28 · [[2026-11-28-002-turkish-officials-destroyed-pro-opposition-tv-channel]] — Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
