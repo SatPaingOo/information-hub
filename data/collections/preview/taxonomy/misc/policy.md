@@ -1,7 +1,7 @@
 ---
 node: "Policy"
 layer: misc
-item_count: 520
+item_count: 521
 ---
 
 # Policy
@@ -17,6 +17,7 @@ item_count: 520
 
 ## Items
 
+- 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
