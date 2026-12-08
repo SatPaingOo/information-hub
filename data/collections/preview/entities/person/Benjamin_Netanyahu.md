@@ -1,7 +1,7 @@
 ---
 name: "Benjamin Netanyahu"
 entity_type: person
-backlink_count: 16
+backlink_count: 17
 ---
 
 # Benjamin Netanyahu
@@ -10,6 +10,7 @@ backlink_count: 16
 
 ## Referenced by
 
+- 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 - 2026-10-30 · [[2026-10-30-001-israeli-opposition-accuses-netanyahu-of-trying-to]] — Israeli opposition accuses Netanyahu of trying to 'delegitimise' election
 - 2026-10-27 · [[2026-10-27-009-turnout-so-far-highest-in-decades-as-israelis-vote-in]] — Turnout so far highest in decades as Israelis vote in pivotal election
 - 2026-10-26 · [[2026-10-26-002-deeply-divided-israel-braces-for-pivotal-election]] — Deeply divided Israel braces for pivotal election

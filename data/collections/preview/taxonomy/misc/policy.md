@@ -1,7 +1,7 @@
 ---
 node: "Policy"
 layer: misc
-item_count: 521
+item_count: 523
 ---
 
 # Policy
@@ -17,6 +17,8 @@ item_count: 521
 
 ## Items
 
+- 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
+- 2026-12-08 · [[2026-12-08-003-nvidia-shares-fall-further-as-huang-s-affair-delays]] — Nvidia shares fall further as Huang's affair delays financial filing
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20

@@ -12041,6 +12041,38 @@
       "title": "Number of places for each country under UK-EU youth travel scheme revealed"
     },
     {
+      "id": "info:item:world:global:2026-12-08-001",
+      "type": "item",
+      "date": "2026-12-08",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
+    },
+    {
+      "id": "info:entity:organization:Joint List",
+      "type": "organization",
+      "name": "Joint List"
+    },
+    {
+      "id": "info:entity:organization:Likud",
+      "type": "organization",
+      "name": "Likud"
+    },
+    {
+      "id": "taxonomy/misc/Government & Politics",
+      "type": "taxonomy",
+      "name": "Government & Politics"
+    },
+    {
+      "id": "info:item:world:global:2026-12-08-003",
+      "type": "item",
+      "date": "2026-12-08",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing"
+    },
+    {
+      "id": "info:entity:organization:SEC",
+      "type": "organization",
+      "name": "SEC"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54226,6 +54258,146 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:entity:person:Gadi Eisenkot",
+      "relation": "opposition leader, Change Bloc head"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:entity:person:Benjamin Netanyahu",
+      "relation": "incumbent prime minister, Likud leader"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:entity:organization:Joint List",
+      "relation": "Arab‑led parliamentary bloc"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:entity:organization:Likud",
+      "relation": "right‑wing ruling party"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:item:world:global:2026-12-04-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "info:item:world:global:2026-11-29-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/misc/Geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/misc/Government & Politics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-001",
+      "target": "taxonomy/misc/Middle East",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:company:Nvidia",
+      "relation": "subject of the filing delay and governance scandal"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:person:Jensen Huang",
+      "relation": "CEO whose undisclosed affairs triggered material weaknesses"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:person:Alice Huang",
+      "relation": "former Megaspeed Ltd executive linked to Chinese intelligence allegations"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:company:Megaspeed Ltd",
+      "relation": "Singapore data‑centre firm employing Alice Huang"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:organization:U.S. Congress",
+      "relation": "conducted hearings on Huang's affairs and chip smuggling"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:entity:organization:SEC",
+      "relation": "regulator receiving delayed 10‑Q filing"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:item:world:global:2026-12-08-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "info:item:world:global:2026-12-04-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/misc/policy",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/category/industry",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-08-003",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -56499,7 +56671,19 @@
       "source": "info:entity:company:Megaspeed Ltd",
       "target": "info:entity:company:Nvidia",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
+    },
+    {
+      "source": "info:entity:company:Megaspeed Ltd",
+      "target": "info:entity:organization:SEC",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Megaspeed Ltd",
+      "target": "info:entity:organization:U.S. Congress",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:company:Megaspeed Ltd",
@@ -56511,13 +56695,13 @@
       "source": "info:entity:company:Megaspeed Ltd",
       "target": "info:entity:person:Alice Huang",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:company:Megaspeed Ltd",
       "target": "info:entity:person:Jensen Huang",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:company:Megaspeed Ltd",
@@ -56839,6 +57023,18 @@
     },
     {
       "source": "info:entity:company:Nvidia",
+      "target": "info:entity:organization:SEC",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Nvidia",
+      "target": "info:entity:organization:U.S. Congress",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Nvidia",
       "target": "info:entity:organization:US Department of Commerce",
       "relation": "co-occurs",
       "weight": "1"
@@ -56853,7 +57049,7 @@
       "source": "info:entity:company:Nvidia",
       "target": "info:entity:person:Alice Huang",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
     },
     {
       "source": "info:entity:company:Nvidia",
@@ -56907,7 +57103,7 @@
       "source": "info:entity:company:Nvidia",
       "target": "info:entity:person:Jensen Huang",
       "relation": "co-occurs",
-      "weight": "8"
+      "weight": "9"
     },
     {
       "source": "info:entity:company:Nvidia",
@@ -66918,6 +67114,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:Joint List",
+      "target": "info:entity:organization:Likud",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Joint List",
+      "target": "info:entity:person:Benjamin Netanyahu",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Joint List",
+      "target": "info:entity:person:Gadi Eisenkot",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Jordanian Interior Ministry",
       "target": "info:entity:person:King Abdullah II",
       "relation": "co-occurs",
@@ -67490,6 +67704,18 @@
     {
       "source": "info:entity:organization:Liberal Democrats",
       "target": "info:entity:product:Excalibur unmanned underwater drone",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Likud",
+      "target": "info:entity:person:Benjamin Netanyahu",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Likud",
+      "target": "info:entity:person:Gadi Eisenkot",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -69306,6 +69532,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:SEC",
+      "target": "info:entity:organization:U.S. Congress",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:SEC",
+      "target": "info:entity:person:Alice Huang",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:SEC",
+      "target": "info:entity:person:Jensen Huang",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:SNCF",
       "target": "info:entity:person:Emmanuel Macron",
       "relation": "co-occurs",
@@ -69775,6 +70019,12 @@
     },
     {
       "source": "info:entity:organization:U.S. Congress",
+      "target": "info:entity:person:Alice Huang",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:U.S. Congress",
       "target": "info:entity:person:Andy Burnham",
       "relation": "co-occurs",
       "weight": "1"
@@ -69796,6 +70046,12 @@
       "target": "info:entity:person:JD Vance",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:organization:U.S. Congress",
+      "target": "info:entity:person:Jensen Huang",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:organization:U.S. Congress",
@@ -71175,7 +71431,7 @@
       "source": "info:entity:person:Alice Huang",
       "target": "info:entity:person:Jensen Huang",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
     },
     {
       "source": "info:entity:person:Alice Weidel",
@@ -71829,7 +72085,7 @@
       "source": "info:entity:person:Benjamin Netanyahu",
       "target": "info:entity:person:Gadi Eisenkot",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
     },
     {
       "source": "info:entity:person:Benjamin Netanyahu",

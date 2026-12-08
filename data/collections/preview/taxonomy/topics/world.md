@@ -1,7 +1,7 @@
 ---
 node: "world"
 layer: topic
-item_count: 386
+item_count: 388
 ---
 
 # world
@@ -17,6 +17,8 @@ item_count: 386
 
 ## Items
 
+- 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
+- 2026-12-08 · [[2026-12-08-003-nvidia-shares-fall-further-as-huang-s-affair-delays]] — Nvidia shares fall further as Huang's affair delays financial filing
 - 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-11-29 · [[2026-11-29-002-dozens-killed-in-myanmar-military-strikes-on-wedding-venue]] — Dozens killed in Myanmar military strikes on wedding venue and school
 - 2026-11-28 · [[2026-11-28-002-turkish-officials-destroyed-pro-opposition-tv-channel]] — Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC
