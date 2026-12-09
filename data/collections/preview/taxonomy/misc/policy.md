@@ -1,7 +1,7 @@
 ---
 node: "Policy"
 layer: misc
-item_count: 523
+item_count: 524
 ---
 
 # Policy
@@ -17,6 +17,7 @@ item_count: 523
 
 ## Items
 
+- 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns
 - 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 - 2026-12-08 · [[2026-12-08-003-nvidia-shares-fall-further-as-huang-s-affair-delays]] — Nvidia shares fall further as Huang's affair delays financial filing
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed

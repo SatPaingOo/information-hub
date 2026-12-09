@@ -12073,6 +12073,27 @@
       "name": "SEC"
     },
     {
+      "id": "info:item:world:global:2026-12-09-001",
+      "type": "item",
+      "date": "2026-12-09",
+      "title": "World on borrowed time with AI safety, Microsoft warns"
+    },
+    {
+      "id": "info:entity:person:Brad Smith",
+      "type": "person",
+      "name": "Brad Smith"
+    },
+    {
+      "id": "info:entity:concept:Recursive self‑improvement",
+      "type": "concept",
+      "name": "Recursive self‑improvement"
+    },
+    {
+      "id": "info:entity:concept:AI regulation",
+      "type": "concept",
+      "name": "AI regulation"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54398,6 +54419,91 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:person:Brad Smith",
+      "relation": "Microsoft President, advocate for AI safety"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:company:Microsoft",
+      "relation": "Major AI investor, proposer of regulatory framework"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:company:OpenAI",
+      "relation": "Developer of GPT‑4, key player in AI competition"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:company:Anthropic",
+      "relation": "Developer of Claude, supports tighter regulation"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:company:Google",
+      "relation": "Developer of Gemini series, influential in LLM landscape"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:concept:Recursive self‑improvement",
+      "relation": "Emergent capability that could outpace safety controls"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "Policy focus to mitigate existential risk"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:item:world:global:2026-12-08-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:item:world:global:2026-12-08-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "info:item:world:global:2026-12-04-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/misc/AI governance",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/misc/Cybersecurity",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-09-001",
+      "target": "taxonomy/misc/Geopolitics",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -54757,7 +54863,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:company:Google",
       "relation": "co-occurs",
-      "weight": "11"
+      "weight": "12"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -54787,7 +54893,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:company:Microsoft",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -54811,7 +54917,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:company:OpenAI",
       "relation": "co-occurs",
-      "weight": "98"
+      "weight": "99"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -54887,6 +54993,12 @@
     },
     {
       "source": "info:entity:company:Anthropic",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
       "target": "info:entity:concept:AI tsar",
       "relation": "co-occurs",
       "weight": "1"
@@ -54942,6 +55054,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:concept:Principal Component Analysis",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:concept:Recursive self‑improvement",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -55248,6 +55366,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:person:António Guterres",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Brad Smith",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56237,9 +56361,15 @@
     },
     {
       "source": "info:entity:company:Google",
+      "target": "info:entity:company:Microsoft",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Google",
       "target": "info:entity:company:OpenAI",
       "relation": "co-occurs",
-      "weight": "11"
+      "weight": "12"
     },
     {
       "source": "info:entity:company:Google",
@@ -56249,9 +56379,21 @@
     },
     {
       "source": "info:entity:company:Google",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Google",
       "target": "info:entity:concept:Agentic AI",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:company:Google",
+      "target": "info:entity:concept:Recursive self‑improvement",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:company:Google",
@@ -56334,6 +56476,12 @@
     {
       "source": "info:entity:company:Google",
       "target": "info:entity:organization:U.S. Department of State",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Google",
+      "target": "info:entity:person:Brad Smith",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56797,11 +56945,23 @@
       "source": "info:entity:company:Microsoft",
       "target": "info:entity:company:OpenAI",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
+    },
+    {
+      "source": "info:entity:company:Microsoft",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:company:Microsoft",
       "target": "info:entity:concept:Agentic AI",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Microsoft",
+      "target": "info:entity:concept:Recursive self‑improvement",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56826,6 +56986,12 @@
     {
       "source": "info:entity:company:Microsoft",
       "target": "info:entity:organization:European Commission",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Microsoft",
+      "target": "info:entity:person:Brad Smith",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -57203,6 +57369,12 @@
     },
     {
       "source": "info:entity:company:OpenAI",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
       "target": "info:entity:concept:AI tsar",
       "relation": "co-occurs",
       "weight": "1"
@@ -57276,6 +57448,12 @@
     {
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:concept:Principal Component Analysis",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
+      "target": "info:entity:concept:Recursive self‑improvement",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -57870,6 +58048,12 @@
     {
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:person:Bernie Sanders",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
+      "target": "info:entity:person:Brad Smith",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -59242,6 +59426,18 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:concept:Recursive self‑improvement",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Brad Smith",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:concept:AI tool compromise",
       "target": "info:entity:organization:Lazarus Group",
       "relation": "co-occurs",
@@ -60564,6 +60760,12 @@
     {
       "source": "info:entity:concept:Principal Component Analysis",
       "target": "info:entity:region:global",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Recursive self‑improvement",
+      "target": "info:entity:person:Brad Smith",
       "relation": "co-occurs",
       "weight": "1"
     },
