@@ -1,7 +1,7 @@
 ---
 name: "NATO"
 entity_type: organization
-backlink_count: 19
+backlink_count: 20
 ---
 
 # NATO
@@ -10,6 +10,7 @@ backlink_count: 19
 
 ## Referenced by
 
+- 2026-12-10 · [[2026-12-10-002-rubio-calls-ukraine-s-zelensky-ungrateful-for-questioning]] — Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 - 2026-11-22 · [[2026-11-22-001-zelensky-defends-crimean-bridge-strikes-as-a-proportional]] — Zelensky defends Crimean Bridge strikes as a proportional response amid rising Russian attacks
 - 2026-11-22 · [[2026-11-22-004-russia-bound-ship-attacked-in-gulf-of-finland]] — Russia-bound ship attacked in Gulf of Finland
 - 2026-11-21 · [[2026-11-21-004-russian-missile-hits-poland-as-ukraine-s-allies-hold]] — Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk

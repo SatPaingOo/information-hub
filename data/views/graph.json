@@ -12094,6 +12094,22 @@
       "name": "AI regulation"
     },
     {
+      "id": "info:item:world:global:2026-12-10-002",
+      "type": "item",
+      "date": "2026-12-10",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support"
+    },
+    {
+      "id": "taxonomy/misc/policy.international_relations",
+      "type": "taxonomy",
+      "name": "policy.international_relations"
+    },
+    {
+      "id": "taxonomy/misc/industry.defense",
+      "type": "taxonomy",
+      "name": "industry.defense"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54504,6 +54520,76 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:entity:person:Marco Rubio",
+      "relation": "U.S. Secretary of State, issued public rebuke"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:entity:person:Volodymyr Zelensky",
+      "relation": "President of Ukraine, criticized U.S. policy"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:entity:organization:NATO",
+      "relation": "Alliance receiving Rubio's warning on Russia's negotiation seriousness"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:entity:region:Ukraine",
+      "relation": "Conflict theater, recipient of U.S. aid"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:item:world:global:2026-12-09-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:item:world:global:2026-12-08-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "info:item:world:global:2026-12-08-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/misc/world.geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/misc/policy.international_relations",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-10-002",
+      "target": "taxonomy/misc/industry.defense",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -68319,6 +68405,12 @@
     },
     {
       "source": "info:entity:organization:NATO",
+      "target": "info:entity:person:Marco Rubio",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:NATO",
       "target": "info:entity:person:Marine Le Pen",
       "relation": "co-occurs",
       "weight": "1"
@@ -68357,7 +68449,7 @@
       "source": "info:entity:organization:NATO",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "5"
+      "weight": "6"
     },
     {
       "source": "info:entity:organization:NATO",
@@ -68399,7 +68491,7 @@
       "source": "info:entity:organization:NATO",
       "target": "info:entity:region:Ukraine",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:organization:NHS",
@@ -74357,11 +74449,17 @@
       "source": "info:entity:person:Marco Rubio",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:person:Marco Rubio",
       "target": "info:entity:product:Starlink",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Marco Rubio",
+      "target": "info:entity:region:Ukraine",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -74884,6 +74982,12 @@
     {
       "source": "info:entity:person:Volodymyr Zelensky",
       "target": "info:entity:region:Russia",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Volodymyr Zelensky",
+      "target": "info:entity:region:Ukraine",
       "relation": "co-occurs",
       "weight": "1"
     },

@@ -1,0 +1,86 @@
+2026-12-10 03:45:30,126 ERROR [world-news] select failed: HTTP 404: {"error":{"message":"cohere/north-mini-code:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2026-12-10 03:45:30,199 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2026-12-10 03:45:30,781 ERROR [world-news] generate error: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01jxveatz8fq4azf0y0459c1xd` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8162, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https
+2026-12-10 03:45:33,824 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2026-12-10 03:45:39,860 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"poolside/laguna-s-2.1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2026-12-10 03:45:49,025 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"poolside/laguna-xs-2.1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2026-12-10 03:46:41,505 INFO [world-news] published 2026-12-10-002 — Rubio calls Ukraine's Zelensky 'ungrateful' for questioning 
+2026-12-10 03:49:08,784 ERROR [world-news] generate error: empty model content
+2026-12-10 03:49:14,927 INFO [world-news] attempt 2 invalid: [": 'tags' is a required property", ": 'related_items' is a required property"]
+2026-12-10 03:49:15,104 ERROR [world-news] generate error: HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jxveatz8fq4azf0y0459c1xd` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7977, Requested 7728. Please try again in 57.7875s. Need more tokens? Upgrade to Dev Tier today at https://con
+2026-12-10 03:49:27,015 WARNING [tech-news] no collect provider available
+2026-12-10 03:49:31,815 WARNING [politics] no collect provider available
+2026-12-10 03:49:35,731 WARNING [products] no collect provider available
+2026-12-10 03:49:36,742 INFO collect done: 1 item(s) published — target 9/10, next run ≈ 2026-12-10T03:57:08+00:00 UTC
+2026-12-10 03:50:38,451 ERROR [world-news] generate error: empty model content
+2026-12-10 03:50:44,426 ERROR [world-news] generate error: HTTP 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+2026-12-10 03:50:53,883 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:51:02,849 WARNING [tech-news] no collect provider available
+2026-12-10 03:51:07,528 WARNING [politics] no collect provider available
+2026-12-10 03:52:14,805 ERROR [products] generate error: bad response: Unterminated string starting at: line 1 column 843 (char 842)
+2026-12-10 03:52:22,009 WARNING [products] no collect provider for deep-dive
+2026-12-10 03:52:24,441 WARNING [products] no collect provider for deep-dive
+2026-12-10 03:52:25,506 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:00:14+00:00 UTC
+2026-12-10 03:56:21,630 ERROR [world-news] generate error: empty model content
+2026-12-10 03:56:27,968 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:56:34,488 WARNING [tech-news] no collect provider available
+2026-12-10 03:56:38,931 WARNING [politics] no collect provider available
+2026-12-10 03:56:41,138 WARNING [products] no collect provider available
+2026-12-10 03:56:42,183 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:04:21+00:00 UTC
+2026-12-10 03:57:13,441 ERROR [world-news] generate error: empty model content
+2026-12-10 03:57:17,242 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:57:18,228 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:57:19,129 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:57:20,056 WARNING [tech-news] no collect provider available
+2026-12-10 03:57:21,278 WARNING [politics] no collect provider available
+2026-12-10 03:57:22,545 WARNING [products] no collect provider available
+2026-12-10 03:57:23,579 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:05:13+00:00 UTC
+2026-12-10 03:58:07,049 ERROR [world-news] generate error: empty model content
+2026-12-10 03:58:10,992 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:58:12,087 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:58:13,059 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:58:14,595 WARNING [tech-news] no collect provider available
+2026-12-10 03:58:15,583 WARNING [politics] no collect provider available
+2026-12-10 03:58:17,121 WARNING [products] no collect provider available
+2026-12-10 03:58:18,171 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:06:07+00:00 UTC
+2026-12-10 03:58:58,706 ERROR [world-news] generate error: empty model content
+2026-12-10 03:59:02,322 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:03,859 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:04,687 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:07,455 WARNING [tech-news] no collect provider available
+2026-12-10 03:59:08,976 WARNING [politics] no collect provider available
+2026-12-10 03:59:10,978 WARNING [products] no collect provider available
+2026-12-10 03:59:12,013 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:06:58+00:00 UTC
+2026-12-10 03:59:48,293 ERROR [world-news] generate error: empty model content
+2026-12-10 03:59:52,508 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:53,760 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:54,470 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 03:59:55,565 WARNING [tech-news] no collect provider available
+2026-12-10 03:59:56,570 WARNING [politics] no collect provider available
+2026-12-10 03:59:58,312 WARNING [products] no collect provider available
+2026-12-10 03:59:59,380 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:07:48+00:00 UTC
+2026-12-10 04:00:40,564 ERROR [world-news] generate error: empty model content
+2026-12-10 04:00:47,163 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:00:50,483 WARNING [tech-news] no collect provider available
+2026-12-10 04:00:51,528 WARNING [politics] no collect provider available
+2026-12-10 04:00:53,199 WARNING [products] no collect provider available
+2026-12-10 04:00:54,261 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:08:40+00:00 UTC
+2026-12-10 04:01:21,306 ERROR [world-news] select failed: empty model content
+2026-12-10 04:01:21,379 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2026-12-10 04:01:22,297 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:01:23,173 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:01:24,238 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:01:25,102 WARNING [tech-news] no collect provider available
+2026-12-10 04:01:26,044 WARNING [politics] no collect provider available
+2026-12-10 04:01:27,173 WARNING [products] no collect provider available
+2026-12-10 04:01:28,208 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:09:51+00:00 UTC
+2026-12-10 04:02:38,868 ERROR [world-news] select failed: empty model content
+2026-12-10 04:02:38,946 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2026-12-10 04:02:41,586 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:02:42,404 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:02:43,182 WARNING [world-news] no collect provider for deep-dive
+2026-12-10 04:02:44,303 WARNING [tech-news] no collect provider available
+2026-12-10 04:02:49,086 WARNING [politics] no collect provider available
+2026-12-10 04:02:51,021 WARNING [products] no collect provider available
+2026-12-10 04:02:52,065 INFO collect done: 0 item(s) published — target 9/10, next run ≈ 2026-12-10T04:12:08+00:00 UTC
