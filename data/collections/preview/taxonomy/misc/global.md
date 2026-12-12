@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 656
+item_count: 658
 ---
 
 # Global
@@ -25,6 +25,8 @@ item_count: 656
 
 ## Items
 
+- 2026-12-12 · [[2026-12-12-003-one-person-killed-in-targeted-attack-on-muslim-community]] — One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
+- 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-12-10 · [[2026-12-10-002-rubio-calls-ukraine-s-zelensky-ungrateful-for-questioning]] — Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns
 - 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM

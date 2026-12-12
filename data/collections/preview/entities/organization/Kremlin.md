@@ -1,7 +1,7 @@
 ---
 name: "Kremlin"
 entity_type: organization
-backlink_count: 2
+backlink_count: 3
 ---
 
 # Kremlin
@@ -10,5 +10,6 @@ backlink_count: 2
 
 ## Referenced by
 
+- 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-11-21 · [[2026-11-21-005-russia-targets-kyiv-crossings-days-after-ukraine-hits]] — Russia targets Kyiv crossings days after Ukraine hits Crimean Bridge
 - 2026-10-13 · [[2026-10-13-002-why-moscow-is-staying-tight-lipped-on-trump-s-energy]] — Why Moscow is staying tight-lipped on Trump's energy ceasefire

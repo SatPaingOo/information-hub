@@ -1,7 +1,7 @@
 ---
 node: "geopolitics"
 layer: topic
-item_count: 164
+item_count: 165
 ---
 
 # geopolitics
@@ -25,6 +25,7 @@ item_count: 164
 
 ## Items
 
+- 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-12-08 · [[2026-12-08-003-nvidia-shares-fall-further-as-huang-s-affair-delays]] — Nvidia shares fall further as Huang's affair delays financial filing
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-11-25 · [[2026-11-25-004-french-ex-president-nicolas-sarkozy-and-wife-carla-bruni]] — French ex‑President Nicolas Sarkozy and wife Carla Bruni to face new trial over alleged Libyan money trail

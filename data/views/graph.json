@@ -12110,6 +12110,43 @@
       "name": "industry.defense"
     },
     {
+      "id": "info:item:world:global:2026-12-12-003",
+      "type": "item",
+      "date": "2026-12-12",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+    },
+    {
+      "id": "info:entity:person:Kaiden Fitterer",
+      "type": "person",
+      "name": "Kaiden Fitterer"
+    },
+    {
+      "id": "info:entity:organization:Islamic Dawah Center",
+      "type": "organization",
+      "name": "Islamic Dawah Center"
+    },
+    {
+      "id": "info:entity:concept:far‑right extremism",
+      "type": "concept",
+      "name": "far‑right extremism"
+    },
+    {
+      "id": "taxonomy/misc/policy.counterterrorism",
+      "type": "taxonomy",
+      "name": "policy.counterterrorism"
+    },
+    {
+      "id": "taxonomy/misc/industry.security",
+      "type": "taxonomy",
+      "name": "industry.security"
+    },
+    {
+      "id": "info:item:world:global:2026-12-12-004",
+      "type": "item",
+      "date": "2026-12-12",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54590,6 +54627,141 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:entity:person:Kaiden Fitterer",
+      "relation": "suspect"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:entity:person:Abdul El‑Said",
+      "relation": "Michigan senator‑elect who identified the security guard"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:entity:person:Zohran Mamdani",
+      "relation": "New York mayor who ordered increased mosque patrols"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:entity:organization:Islamic Dawah Center",
+      "relation": "targeted mosque"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:entity:concept:far‑right extremism",
+      "relation": "ideological motivation"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:item:world:global:2026-12-10-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "info:item:world:global:2026-12-09-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/misc/world.geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/misc/policy.counterterrorism",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-003",
+      "target": "taxonomy/misc/industry.security",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:entity:person:Volodymyr Zelensky",
+      "relation": "Ukrainian president; endorsed U.S. ceasefire proposal"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "Russian president; suggested ceasefire dates to Trump"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:entity:person:Donald Trump",
+      "relation": "U.S. president; brokered ceasefire and prisoner swap"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:entity:organization:Kremlin",
+      "relation": "Russian executive office; confirmed Putin’s proposal"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:item:world:global:2026-12-12-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "info:item:world:global:2026-12-10-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/misc/policy",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-12-004",
+      "target": "taxonomy/misc/global",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -61234,6 +61406,30 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:concept:far‑right extremism",
+      "target": "info:entity:organization:Islamic Dawah Center",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:far‑right extremism",
+      "target": "info:entity:person:Abdul El‑Said",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:far‑right extremism",
+      "target": "info:entity:person:Kaiden Fitterer",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:far‑right extremism",
+      "target": "info:entity:person:Zohran Mamdani",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:concept:femicide",
       "target": "info:entity:organization:Amnesty International",
       "relation": "co-occurs",
@@ -67210,6 +67406,24 @@
       "weight": "2"
     },
     {
+      "source": "info:entity:organization:Islamic Dawah Center",
+      "target": "info:entity:person:Abdul El‑Said",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Islamic Dawah Center",
+      "target": "info:entity:person:Kaiden Fitterer",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Islamic Dawah Center",
+      "target": "info:entity:person:Zohran Mamdani",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
       "target": "info:entity:organization:Kpler",
       "relation": "co-occurs",
@@ -67513,19 +67727,19 @@
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Donald Trump",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:organization:Kremlin",
@@ -71579,9 +71793,21 @@
     },
     {
       "source": "info:entity:person:Abdul El‑Said",
+      "target": "info:entity:person:Kaiden Fitterer",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Abdul El‑Said",
       "target": "info:entity:person:Mike Rogers",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:person:Abdul El‑Said",
+      "target": "info:entity:person:Zohran Mamdani",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:person:Abdulrahman Alfozan",
@@ -73183,13 +73409,13 @@
       "source": "info:entity:person:Donald Trump",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "10"
+      "weight": "11"
     },
     {
       "source": "info:entity:person:Donald Trump",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "15"
+      "weight": "16"
     },
     {
       "source": "info:entity:person:Donald Trump",
@@ -74146,6 +74372,12 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:person:Kaiden Fitterer",
+      "target": "info:entity:person:Zohran Mamdani",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:person:Kathy Hochul",
       "target": "info:entity:person:Letitia James",
       "relation": "co-occurs",
@@ -74899,7 +75131,7 @@
       "source": "info:entity:person:Vladimir Putin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "23"
+      "weight": "24"
     },
     {
       "source": "info:entity:person:Vladimir Putin",
