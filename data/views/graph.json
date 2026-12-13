@@ -12147,6 +12147,53 @@
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
     },
     {
+      "id": "info:item:world:global:2026-12-13-001",
+      "type": "item",
+      "date": "2026-12-13",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast"
+    },
+    {
+      "id": "info:entity:organization:Serbian Government",
+      "type": "organization",
+      "name": "Serbian Government"
+    },
+    {
+      "id": "info:item:world:global:2026-12-13-002",
+      "type": "item",
+      "date": "2026-12-13",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes"
+    },
+    {
+      "id": "info:entity:company:Prva Iskra‑Namenska Proizvodnja",
+      "type": "company",
+      "name": "Prva Iskra‑Namenska Proizvodnja"
+    },
+    {
+      "id": "info:entity:person:Bratislav Gašić",
+      "type": "person",
+      "name": "Bratislav Gašić"
+    },
+    {
+      "id": "info:entity:region:Barič",
+      "type": "region",
+      "name": "Barič"
+    },
+    {
+      "id": "taxonomy/misc/world:geopolitics",
+      "type": "taxonomy",
+      "name": "world:geopolitics"
+    },
+    {
+      "id": "taxonomy/misc/policy:defense",
+      "type": "taxonomy",
+      "name": "policy:defense"
+    },
+    {
+      "id": "taxonomy/misc/industry:chemical",
+      "type": "taxonomy",
+      "name": "industry:chemical"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54762,6 +54809,141 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:entity:organization:Serbian Government",
+      "relation": "responsible for safety oversight and emergency coordination"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:entity:organization:United Nations Office for the Coordination of Humanitarian Affairs",
+      "relation": "providing on‑ground humanitarian assessment and support"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:entity:company:OpenAI",
+      "relation": "partnering on AI predictive modelling for disaster response"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:entity:model:Google Gemini",
+      "relation": "used in pilot to generate blast‑impact forecasts"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:item:world:global:2026-12-12-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "info:item:world:global:2026-12-12-004",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/topic/world",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/misc/policy",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-001",
+      "target": "taxonomy/category/industry",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:entity:company:Prva Iskra‑Namenska Proizvodnja",
+      "relation": "operator of the explosives factory where the blasts occurred"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:entity:organization:Student List",
+      "relation": "opposition coalition that won October elections but has not yet formed government"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:entity:person:Bratislav Gašić",
+      "relation": "acting defence minister who raised sabotage possibility"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:entity:region:Barič",
+      "relation": "town near Belgrade heavily damaged by the explosions"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:item:world:global:2026-12-13-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:item:world:global:2026-12-12-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "info:item:world:global:2026-12-12-004",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/misc/world:geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/misc/policy:defense",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-13-002",
+      "target": "taxonomy/misc/industry:chemical",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -57857,7 +58039,7 @@
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:model:Google Gemini",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:company:OpenAI",
@@ -58149,6 +58331,12 @@
     },
     {
       "source": "info:entity:company:OpenAI",
+      "target": "info:entity:organization:Serbian Government",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
       "target": "info:entity:organization:South African Government",
       "relation": "co-occurs",
       "weight": "1"
@@ -58186,6 +58374,12 @@
     {
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:organization:United Nations",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
+      "target": "info:entity:organization:United Nations Office for the Coordination of Humanitarian Affairs",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -59086,6 +59280,24 @@
     {
       "source": "info:entity:company:Product Hunt",
       "target": "info:entity:product:SimpleSpread",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Prva Iskra‑Namenska Proizvodnja",
+      "target": "info:entity:organization:Student List",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Prva Iskra‑Namenska Proizvodnja",
+      "target": "info:entity:person:Bratislav Gašić",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Prva Iskra‑Namenska Proizvodnja",
+      "target": "info:entity:region:Barič",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -63282,6 +63494,18 @@
       "target": "info:entity:model:OpenAI GPT‑4‑Turbo",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:model:Google Gemini",
+      "target": "info:entity:organization:Serbian Government",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Google Gemini",
+      "target": "info:entity:organization:United Nations Office for the Coordination of Humanitarian Affairs",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:model:Google Gemini",
@@ -70130,6 +70354,12 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:Serbian Government",
+      "target": "info:entity:organization:United Nations Office for the Coordination of Humanitarian Affairs",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Services Australia",
       "target": "info:entity:person:Anthony Albanese",
       "relation": "co-occurs",
@@ -70294,6 +70524,18 @@
     {
       "source": "info:entity:organization:Student List",
       "target": "info:entity:person:Aleksandar Vučić",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Student List",
+      "target": "info:entity:person:Bratislav Gašić",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Student List",
+      "target": "info:entity:region:Barič",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -72694,6 +72936,12 @@
     {
       "source": "info:entity:person:Bill Miller",
       "target": "info:entity:person:JD Vance",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Bratislav Gašić",
+      "target": "info:entity:region:Barič",
       "relation": "co-occurs",
       "weight": "1"
     },

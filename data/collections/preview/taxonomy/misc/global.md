@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 658
+item_count: 660
 ---
 
 # Global
@@ -25,6 +25,8 @@ item_count: 658
 
 ## Items
 
+- 2026-12-13 · [[2026-12-13-001-volunteers-give-mattresses-and-food-to-those-displaced-by]] — Volunteers give mattresses and food to those displaced by Serbian blast
+- 2026-12-13 · [[2026-12-13-002-serbia-explosion-survivors-describe-waking-to-screams-and]] — Serbia explosion survivors describe waking to screams and blasts rocking homes
 - 2026-12-12 · [[2026-12-12-003-one-person-killed-in-targeted-attack-on-muslim-community]] — One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
 - 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-12-10 · [[2026-12-10-002-rubio-calls-ukraine-s-zelensky-ungrateful-for-questioning]] — Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
