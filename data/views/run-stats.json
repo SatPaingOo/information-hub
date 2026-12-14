@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:13:06+00:00",
+  "generated_at": "2026-12-14T10:55:09+00:00",
   "per_day_provider_model": {
     "2026-08-17": {
       "groq": {
@@ -5852,6 +5852,68 @@
           "tokens": 0
         }
       }
+    },
+    "2026-12-14": {
+      "openrouter": {
+        "cohere/north-mini-code:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "nvidia/nemotron-3-super-120b-a12b:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "poolside/laguna-s-2.1:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "poolside/laguna-xs-2.1:free": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "openrouter/free": {
+          "calls": 24,
+          "ok": 14,
+          "errors": 10,
+          "tokens": 55132
+        }
+      },
+      "groq": {
+        "openai/gpt-oss-120b": {
+          "calls": 5,
+          "ok": 3,
+          "errors": 2,
+          "tokens": 11193
+        },
+        "openai/gpt-oss-20b": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        }
+      },
+      "gemini": {
+        "gemini-3.5-flash-lite": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        },
+        "gemini-3.5-flash": {
+          "calls": 1,
+          "ok": 0,
+          "errors": 1,
+          "tokens": 0
+        }
+      }
     }
   },
   "errors_by_day": {
@@ -6440,6 +6502,12 @@
       "HTTP 413": 2,
       "network": 29,
       "HTTP 429": 6
+    },
+    "2026-12-14": {
+      "HTTP 404": 4,
+      "HTTP 429": 3,
+      "HTTP 413": 2,
+      "network": 10
     }
   }
 }

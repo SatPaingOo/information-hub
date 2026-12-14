@@ -1,7 +1,7 @@
 ---
 name: "Xi Jinping"
 entity_type: person
-backlink_count: 5
+backlink_count: 6
 ---
 
 # Xi Jinping
@@ -10,6 +10,7 @@ backlink_count: 5
 
 ## Referenced by
 
+- 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
 - 2026-09-28 · [[2026-09-28-007-trump-xi-summit-what-wasn-t-said-might-matter-the-most]] — Trump‑Xi summit: What wasn’t said might matter the most
 - 2026-09-25 · [[2026-09-25-003-media-outlets-banned-by-trump-denied-access-to-white-house]] — Media outlets banned by Trump denied access to White House dinner despite judge's order
 - 2026-09-24 · [[2026-09-24-002-ai-superpower-ambitions-take-centre-stage-as-trump-and-xi]] — AI superpower ambitions take centre stage as Trump and Xi meet

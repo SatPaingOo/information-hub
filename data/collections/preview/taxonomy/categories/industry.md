@@ -1,7 +1,7 @@
 ---
 node: "industry"
 layer: category
-item_count: 442
+item_count: 446
 ---
 
 # industry
@@ -21,6 +21,10 @@ item_count: 442
 
 ## Items
 
+- 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
+- 2026-12-14 · [[2026-12-14-002-israel-s-new-cabinet-approves-inquiry-into-7-october-2023]] — Israel's new cabinet approves inquiry into 7 October 2023 attack
+- 2026-12-14 · [[2026-12-14-003-burnham-says-he-will-call-out-putin-if-he-joins-g20-via]] — Burnham says he will call out Putin if he joins G20 via video
+- 2026-12-14 · [[2026-12-14-004-race-to-find-survivors-as-dozens-feared-trapped-in-india]] — Race to find survivors as dozens feared trapped in India coal mine
 - 2026-12-13 · [[2026-12-13-001-volunteers-give-mattresses-and-food-to-those-displaced-by]] — Volunteers give mattresses and food to those displaced by Serbian blast
 - 2026-12-13 · [[2026-12-13-001-volunteers-give-mattresses-and-food-to-those-displaced-by]] — Volunteers give mattresses and food to those displaced by Serbian blast
 - 2026-12-13 · [[2026-12-13-002-serbia-explosion-survivors-describe-waking-to-screams-and]] — Serbia explosion survivors describe waking to screams and blasts rocking homes

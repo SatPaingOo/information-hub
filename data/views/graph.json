@@ -12194,6 +12194,100 @@
       "name": "industry:chemical"
     },
     {
+      "id": "info:item:world:global:2026-12-14-001",
+      "type": "item",
+      "date": "2026-12-14",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
+    },
+    {
+      "id": "info:entity:organization:People's Liberation Army Engineering Corps",
+      "type": "organization",
+      "name": "People's Liberation Army Engineering Corps"
+    },
+    {
+      "id": "taxonomy/misc/natural_disasters",
+      "type": "taxonomy",
+      "name": "natural_disasters"
+    },
+    {
+      "id": "taxonomy/misc/ai_governance",
+      "type": "taxonomy",
+      "name": "ai_governance"
+    },
+    {
+      "id": "taxonomy/misc/china_policy",
+      "type": "taxonomy",
+      "name": "china_policy"
+    },
+    {
+      "id": "info:item:world:global:2026-12-14-002",
+      "type": "item",
+      "date": "2026-12-14",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack"
+    },
+    {
+      "id": "taxonomy/misc/policy.inquiry",
+      "type": "taxonomy",
+      "name": "policy.inquiry"
+    },
+    {
+      "id": "info:item:world:global:2026-12-14-003",
+      "type": "item",
+      "date": "2026-12-14",
+      "title": "Burnham says he will call out Putin if he joins G20 via video"
+    },
+    {
+      "id": "info:entity:organization:G20",
+      "type": "organization",
+      "name": "G20"
+    },
+    {
+      "id": "info:entity:organization:Euroclear",
+      "type": "organization",
+      "name": "Euroclear"
+    },
+    {
+      "id": "taxonomy/misc/global governance",
+      "type": "taxonomy",
+      "name": "global governance"
+    },
+    {
+      "id": "info:item:world:global:2026-12-14-004",
+      "type": "item",
+      "date": "2026-12-14",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine"
+    },
+    {
+      "id": "info:entity:company:Eastern Coalfields Limited (ECL)",
+      "type": "company",
+      "name": "Eastern Coalfields Limited (ECL)"
+    },
+    {
+      "id": "info:entity:organization:Indian Air Force",
+      "type": "organization",
+      "name": "Indian Air Force"
+    },
+    {
+      "id": "info:entity:region:West Bengal",
+      "type": "region",
+      "name": "West Bengal"
+    },
+    {
+      "id": "info:entity:concept:Methane",
+      "type": "concept",
+      "name": "Methane"
+    },
+    {
+      "id": "taxonomy/misc/policy:industrial safety",
+      "type": "taxonomy",
+      "name": "policy:industrial safety"
+    },
+    {
+      "id": "taxonomy/misc/industry:mining",
+      "type": "taxonomy",
+      "name": "industry:mining"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -54944,6 +55038,281 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:entity:person:Xi Jinping",
+      "relation": "President of China, ordered all‑out rescue effort"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:entity:organization:People's Liberation Army Engineering Corps",
+      "relation": "Deployed for rescue and infrastructure clearance"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:entity:company:OpenAI",
+      "relation": "Provider of LLM tools used by NGOs for information triage"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:entity:company:Anthropic",
+      "relation": "Developer of Claude model applied in satellite‑imagery analysis"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:item:world:global:2026-12-13-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:item:world:global:2026-12-13-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "info:item:world:global:2026-12-12-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/misc/natural_disasters",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/misc/ai_governance",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-001",
+      "target": "taxonomy/misc/china_policy",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:entity:person:Gadi Eisenkot",
+      "relation": "Prime Minister who championed the inquiry"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:entity:person:Benjamin Netanyahu",
+      "relation": "Former Prime Minister opposed the inquiry"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:entity:organization:Hamas",
+      "relation": "Perpetrator of the 7 October attack"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:entity:organization:Israeli Defence Forces",
+      "relation": "Military body subject to inquiry scrutiny"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:item:world:global:2026-12-14-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "info:item:world:global:2026-12-13-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/misc/world.geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/misc/policy.inquiry",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-002",
+      "target": "taxonomy/misc/industry.security",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:entity:person:Andy Burnham",
+      "relation": "UK Prime Minister and G20 attendee"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "Russian President joining G20 remotely"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:entity:organization:G20",
+      "relation": "International forum hosting the summit"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:entity:organization:Euroclear",
+      "relation": "Central securities depository holding majority of frozen Russian assets"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:entity:person:Rachel Reeves",
+      "relation": "Former UK Chancellor leading asset‑transfer initiative"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:item:world:global:2026-12-14-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:item:world:global:2026-12-14-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "info:item:world:global:2026-12-13-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/misc/global governance",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-003",
+      "target": "taxonomy/misc/Ukraine conflict",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:entity:company:Eastern Coalfields Limited (ECL)",
+      "relation": "State‑owned mining company overseeing the mine contract"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:entity:organization:Indian Air Force",
+      "relation": "Providing airlift for specialist rescue team"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:entity:region:West Bengal",
+      "relation": "Location of the mine and jurisdiction of the chief minister"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:entity:concept:Methane",
+      "relation": "Flammable gas suspected to have triggered the explosion"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:item:world:global:2026-12-14-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "info:item:world:global:2026-12-14-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/misc/world:geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/misc/policy:industrial safety",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-14-004",
+      "target": "taxonomy/misc/industry:mining",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -55357,7 +55726,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:company:OpenAI",
       "relation": "co-occurs",
-      "weight": "99"
+      "weight": "100"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -55757,6 +56126,12 @@
     },
     {
       "source": "info:entity:company:Anthropic",
+      "target": "info:entity:organization:People's Liberation Army Engineering Corps",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
       "target": "info:entity:organization:TechCrunch",
       "relation": "co-occurs",
       "weight": "1"
@@ -56035,7 +56410,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:person:Xi Jinping",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -56592,6 +56967,24 @@
     {
       "source": "info:entity:company:Doneit",
       "target": "info:entity:region:Myanmar",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Eastern Coalfields Limited (ECL)",
+      "target": "info:entity:concept:Methane",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Eastern Coalfields Limited (ECL)",
+      "target": "info:entity:organization:Indian Air Force",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Eastern Coalfields Limited (ECL)",
+      "target": "info:entity:region:West Bengal",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -58301,6 +58694,12 @@
     },
     {
       "source": "info:entity:company:OpenAI",
+      "target": "info:entity:organization:People's Liberation Army Engineering Corps",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:OpenAI",
       "target": "info:entity:organization:Polish Interior Ministry",
       "relation": "co-occurs",
       "weight": "1"
@@ -58891,7 +59290,7 @@
       "source": "info:entity:company:OpenAI",
       "target": "info:entity:person:Xi Jinping",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:company:OpenAI",
@@ -60972,6 +61371,18 @@
     {
       "source": "info:entity:concept:Machine Teaching",
       "target": "info:entity:organization:arXiv",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Methane",
+      "target": "info:entity:organization:Indian Air Force",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Methane",
+      "target": "info:entity:region:West Bengal",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -65866,6 +66277,30 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:Euroclear",
+      "target": "info:entity:organization:G20",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Euroclear",
+      "target": "info:entity:person:Andy Burnham",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Euroclear",
+      "target": "info:entity:person:Rachel Reeves",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Euroclear",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:European Border and Coast Guard Agency",
       "target": "info:entity:organization:European Union",
       "relation": "co-occurs",
@@ -66628,6 +67063,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:G20",
+      "target": "info:entity:person:Andy Burnham",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:G20",
+      "target": "info:entity:person:Rachel Reeves",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:G20",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Gemelli Hospital",
       "target": "info:entity:organization:Vatican",
       "relation": "co-occurs",
@@ -67019,6 +67472,12 @@
     },
     {
       "source": "info:entity:organization:Hamas",
+      "target": "info:entity:organization:Israeli Defence Forces",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Hamas",
       "target": "info:entity:organization:Israeli Defense Forces",
       "relation": "co-occurs",
       "weight": "2"
@@ -67033,7 +67492,13 @@
       "source": "info:entity:organization:Hamas",
       "target": "info:entity:person:Benjamin Netanyahu",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
+    },
+    {
+      "source": "info:entity:organization:Hamas",
+      "target": "info:entity:person:Gadi Eisenkot",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:organization:HarperCollins",
@@ -67386,6 +67851,12 @@
     {
       "source": "info:entity:organization:India",
       "target": "info:entity:person:Vladimir Putin",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Indian Air Force",
+      "target": "info:entity:region:West Bengal",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -67765,7 +68236,13 @@
       "source": "info:entity:organization:Israeli Defence Forces",
       "target": "info:entity:person:Benjamin Netanyahu",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
+    },
+    {
+      "source": "info:entity:organization:Israeli Defence Forces",
+      "target": "info:entity:person:Gadi Eisenkot",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:organization:Israeli Defence Forces",
@@ -69708,6 +70185,12 @@
     {
       "source": "info:entity:organization:Pentagon Office of Inspector General",
       "target": "info:entity:person:Brian Katulis",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:People's Liberation Army Engineering Corps",
+      "target": "info:entity:person:Xi Jinping",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -72463,7 +72946,7 @@
       "source": "info:entity:person:Andy Burnham",
       "target": "info:entity:person:Rachel Reeves",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:person:Andy Burnham",
@@ -72523,7 +73006,7 @@
       "source": "info:entity:person:Andy Burnham",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:person:Andy Burnham",
@@ -72847,7 +73330,7 @@
       "source": "info:entity:person:Benjamin Netanyahu",
       "target": "info:entity:person:Gadi Eisenkot",
       "relation": "co-occurs",
-      "weight": "4"
+      "weight": "5"
     },
     {
       "source": "info:entity:person:Benjamin Netanyahu",
@@ -75198,6 +75681,12 @@
     {
       "source": "info:entity:person:Professor Michal PÄdziwiatr",
       "target": "info:entity:region:Krakow",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Rachel Reeves",
+      "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
       "weight": "1"
     },
