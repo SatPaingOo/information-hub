@@ -1,7 +1,7 @@
 ---
 name: "Volodymyr Zelensky"
 entity_type: person
-backlink_count: 54
+backlink_count: 55
 ---
 
 # Volodymyr Zelensky
@@ -10,6 +10,7 @@ backlink_count: 54
 
 ## Referenced by
 
+- 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-12-10 · [[2026-12-10-002-rubio-calls-ukraine-s-zelensky-ungrateful-for-questioning]] — Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 - 2026-11-22 · [[2026-11-22-001-zelensky-defends-crimean-bridge-strikes-as-a-proportional]] — Zelensky defends Crimean Bridge strikes as a proportional response amid rising Russian attacks

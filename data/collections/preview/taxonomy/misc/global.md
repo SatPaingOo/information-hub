@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 664
+item_count: 665
 ---
 
 # Global
@@ -25,6 +25,7 @@ item_count: 664
 
 ## Items
 
+- 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
 - 2026-12-14 · [[2026-12-14-002-israel-s-new-cabinet-approves-inquiry-into-7-october-2023]] — Israel's new cabinet approves inquiry into 7 October 2023 attack
 - 2026-12-14 · [[2026-12-14-003-burnham-says-he-will-call-out-putin-if-he-joins-g20-via]] — Burnham says he will call out Putin if he joins G20 via video

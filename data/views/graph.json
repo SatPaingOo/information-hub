@@ -12288,6 +12288,17 @@
       "name": "industry:mining"
     },
     {
+      "id": "info:item:world:global:2026-12-17-002",
+      "type": "item",
+      "date": "2026-12-17",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap"
+    },
+    {
+      "id": "taxonomy/misc/humanitarian affairs",
+      "type": "taxonomy",
+      "name": "humanitarian affairs"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55313,6 +55324,76 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:entity:person:Steve Witkoff",
+      "relation": "US special envoy attending swap"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:entity:person:Jared Kushner",
+      "relation": "US special envoy attending swap"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:entity:person:Volodymyr Zelensky",
+      "relation": "Ukrainian president welcoming exchange"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "Russian president praised for cooperation"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:entity:organization:Kremlin",
+      "relation": "Russian executive authority overseeing swap"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:item:world:global:2026-12-14-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "info:item:world:global:2026-12-14-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/misc/humanitarian affairs",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-17-002",
+      "target": "taxonomy/misc/US foreign policy",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -68432,15 +68513,27 @@
     },
     {
       "source": "info:entity:organization:Kremlin",
+      "target": "info:entity:person:Jared Kushner",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Kremlin",
+      "target": "info:entity:person:Steve Witkoff",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
     },
     {
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "3"
+      "weight": "4"
     },
     {
       "source": "info:entity:organization:Kremlin",
@@ -74818,19 +74911,19 @@
       "source": "info:entity:person:Jared Kushner",
       "target": "info:entity:person:Steve Witkoff",
       "relation": "co-occurs",
-      "weight": "5"
+      "weight": "6"
     },
     {
       "source": "info:entity:person:Jared Kushner",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "5"
+      "weight": "6"
     },
     {
       "source": "info:entity:person:Jared Kushner",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "8"
+      "weight": "9"
     },
     {
       "source": "info:entity:person:Javier Milei",
@@ -75796,13 +75889,13 @@
       "source": "info:entity:person:Steve Witkoff",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "7"
+      "weight": "8"
     },
     {
       "source": "info:entity:person:Steve Witkoff",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "8"
+      "weight": "9"
     },
     {
       "source": "info:entity:person:Steve Witkoff",
@@ -75868,7 +75961,7 @@
       "source": "info:entity:person:Vladimir Putin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "24"
+      "weight": "25"
     },
     {
       "source": "info:entity:person:Vladimir Putin",
