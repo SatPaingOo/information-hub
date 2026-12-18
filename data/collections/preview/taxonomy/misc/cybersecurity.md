@@ -1,7 +1,7 @@
 ---
 node: "Cybersecurity"
 layer: misc
-item_count: 9
+item_count: 10
 ---
 
 # Cybersecurity
@@ -16,6 +16,7 @@ item_count: 9
 
 ## Items
 
+- 2026-12-18 · [[2026-12-18-001-chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is]] — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-05 · [[2026-11-05-007-zero-wire-cloudflare-s-agentic-ai-for-cve-exposure-scanning]] — Zero Wire: Cloudflare’s Agentic AI for CVE Exposure Scanning

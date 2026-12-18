@@ -1,7 +1,7 @@
 ---
 node: "world"
 layer: topic
-item_count: 400
+item_count: 401
 ---
 
 # world
@@ -17,6 +17,7 @@ item_count: 400
 
 ## Items
 
+- 2026-12-18 · [[2026-12-18-001-chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is]] — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
 - 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
 - 2026-12-14 · [[2026-12-14-002-israel-s-new-cabinet-approves-inquiry-into-7-october-2023]] — Israel's new cabinet approves inquiry into 7 October 2023 attack

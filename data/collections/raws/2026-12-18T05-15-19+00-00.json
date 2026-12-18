@@ -1,0 +1,121 @@
+{
+  "run_timestamp": "2026-12-18T05:15:19+00:00",
+  "items": [
+    {
+      "id": "info:item:world:global:2026-12-18-001",
+      "key": "2026-12-18-001",
+      "date": "2026-12-18",
+      "content_type": "digest",
+      "topic": "world",
+      "region": "global",
+      "categories": [
+        "policy",
+        "industry"
+      ],
+      "source": {
+        "name": "feeds.bbci.co.uk",
+        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+        "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "type": "rss"
+      },
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "tldr": "A new AI-driven offensive framework called Artex has been released publicly and quickly adopted by low‑skill actors, enabling automated, high‑volume cyber attacks across governments, corporations and critical infrastructure. The tool’s speed and persistence have triggered an unprecedented surge in breaches since November 2026, overwhelming defenders and prompting warnings of a sustained \"chaos phase\" in cyber security.",
+      "background": "Since early November 2026, a wave of cyber intrusions has hit the UK Department for Work and Pensions, the European Commission, major banks, transport operators, health providers and even cyber‑security firms themselves. Analysts attribute the spike to the July 2026 release of Artex by a developer using the handle Autumn‑27. Although the creator intended Artex for defensive testing, the code was downloaded thousands of times and repurposed for real‑world attacks. After South Korean banks were compromised, the author pulled the repository and placed it behind a paywall, but functional copies and dozens of copycat Agentic Offensive Frameworks (AOFs) remain freely circulating.",
+      "analysis": [
+        {
+          "heading": "AI‑Powered Offensive Frameworks Lower the Barrier to Entry",
+          "content": "Artex and its derivatives turn a conversational LLM into an autonomous hacking agent that can enumerate vulnerabilities, craft exploits and exfiltrate data with minimal human guidance. Researchers at Have I Been Squatted recovered a Chinese‑speaking operator’s chat log showing 166 prompts that drove more than 120,000 automated actions against targets in three countries, successfully stealing credentials from a Japanese university. This demonstrates that the technical expertise once required for sophisticated intrusion is now compressed into a few natural‑language instructions, dramatically expanding the pool of potential attackers."
+        },
+        {
+          "heading": "Speed, Scale and Persistence Redefine Attack Dynamics",
+          "content": "Unlike traditional scripts that run once and stop, AOFs continuously probe multiple attack surfaces in parallel, adapting when a vector fails. Horizon3 CEO Snehal Antani notes that tasks previously taking days now complete in hours, and a single operator can launch fleets of agents that operate around the clock. A UK incident responder likened defending against such swarms to \"having a punch‑up with an octopus\" because the defender must simultaneously block many independent limbs. The result is a sharp increase in both the volume and velocity of breaches, overwhelming patch‑management cycles and security‑operations centers."
+        },
+        {
+          "heading": "Defensive AI and Policy Responses Are Racing to Catch Up",
+          "content": "Security vendors claim their own AI‑driven detection platforms can identify and quarantine AOF activity within minutes, and the UK National Cyber Security Centre predicts AI will ultimately be a net defensive advantage. However, the immediate outlook is a \"bumpy ride\" as organisations struggle to patch a rapidly expanding vulnerability landscape while attackers leverage the same LLMs — such as Anthropic’s Claude and DeepSeek — for reconnaissance, translation and exploit generation. Policymakers are under pressure to accelerate mandatory vulnerability‑disclosure regimes, enforce stricter software‑supply‑chain controls and consider liability frameworks for AI model providers whose systems are misused."
+        }
+      ],
+      "key_facts": [
+        "Artex released July 2026 by Autumn‑27; taken offline October after South Korean bank hacks.",
+        "Functional copies and dozens of copycat AOFs remain publicly available.",
+        "One operator used 166 prompts to execute >120,000 automated actions, compromising a Japanese university.",
+        "UK DWP, European Commission, major banks, transport and health sectors all reported breaches since November 2026.",
+        "Horizon3 reports attack volume and velocity jumped sharply in the last 30 days."
+      ],
+      "implications": [
+        "Low‑skill actors can now conduct sophisticated, persistent campaigns, expanding the threat actor base.",
+        "Organisations face a compressed window to patch vulnerabilities before automated agents exploit them.",
+        "Stolen credentials and personal data will fuel downstream fraud, phishing and identity‑theft campaigns for months.",
+        "Regulatory pressure will increase for mandatory AI‑model usage audits and liability for misuse.",
+        "Defensive AI tooling must evolve at least as fast as offensive frameworks to avoid a permanent asymmetry."
+      ],
+      "outlook": "In the near term, the cyber‑security landscape will remain volatile as AOFs proliferate and defenders scramble to integrate AI‑enhanced detection, automated patching and zero‑trust architectures. Over the next 12‑18 months, expect a wave of regulatory initiatives — especially in the EU, UK and US — targeting the distribution of offensive AI code and imposing stricter software‑bill‑of‑materials transparency. If defensive AI matures faster than offensive tooling, the \"chaos phase\" could transition to a new equilibrium where automated defence neutralises most low‑level swarms, but nation‑state actors will likely retain the upper hand in bespoke, high‑value intrusions.",
+      "entities": [
+        {
+          "type": "product",
+          "name": "Artex",
+          "relation": "AI offensive framework that triggered the surge"
+        },
+        {
+          "type": "company",
+          "name": "Anthropic",
+          "relation": "Provider of Claude LLM used by attackers to power Artex agents"
+        },
+        {
+          "type": "organization",
+          "name": "Department for Work and Pensions (DWP)",
+          "relation": "UK government agency breached in the recent wave"
+        },
+        {
+          "type": "organization",
+          "name": "European Commission",
+          "relation": "EU executive body reporting AI‑enabled attacks"
+        }
+      ],
+      "tags": [
+        "cybersecurity",
+        "AI",
+        "agentic AI",
+        "Artex",
+        "AOF",
+        "threat intelligence",
+        "regulation"
+      ],
+      "related_items": [
+        "info:item:world:global:2026-12-17-002",
+        "info:item:world:global:2026-12-14-001"
+      ],
+      "related_taxonomy": [
+        {
+          "node": "agentic AI",
+          "relation": "relates"
+        },
+        {
+          "node": "cybersecurity",
+          "relation": "relates"
+        },
+        {
+          "node": "AI regulation",
+          "relation": "relates"
+        }
+      ],
+      "word_count": 660,
+      "collection": "world-news",
+      "provenance": {
+        "generated_by": {
+          "provider": "openrouter",
+          "model": "openrouter/free",
+          "prompt_version": "v3.1",
+          "supports_json": true
+        },
+        "schema_version": "v3"
+      },
+      "related_notes": [
+        "2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine",
+        "2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors"
+      ],
+      "fulltext": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking\n- Published\nTake a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.\nIt seems no sector is safe in what is an unprecedented global surge in hacks.\nCrucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.\nSo have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.\n\"I've never seen anything like this in my 25 years of reporting on cyber security,\" said podcaster Patrick Gray on his latest Risky Business show.\n\"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now.\"\nSo what has happened to explain this surge?\nThe main reason appears to be the arrival of a new powerful AI hacking tool: Artex.\nWhat is Artex?\nThere have been growing fears this year that ever-more powerful AI systems will supercharge hacking.\nArtex appears to be the first tool where that hypothetical risk has become real.\nIt allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber attacks with little human oversight.\nThe software was first shared online in July 2026 by a developer using the username Autumn-27.\nIt was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks.\nHacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October.\nThe Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse.\nBut it's too late.\nWorking versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs).\n\"We've seen a clear jump in attack volume and velocity over the last 30 days,\" says Snehal Antani, CEO of cyber security firm Horizon3.\nHe said what used to take a skilled hacker days or weeks \"is now happening in hours\".\n\"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set,\" he said.\nLike fighting an octopus\nWhat makes AOFs so potent isn't their hacking skill - it's their speed and persistence.\nActing independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server.\nOne cyber-attack responder, who sits in high-level UK meetings about the cyber threat, told me fending off an Artex attack is like \"having a punch up with an octopus\".\nIt's allowing less skilled hackers to break into systems using simple prompts.\nWe know this because some careless Artex users have left folders exposed online for researchers to analyse.\nExperts at cyber security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude.\nThe hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night.\nThey asked it to target \"high and critical vulnerabilities only\", and told it to \"be thorough, miss nothing\".\nThe logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university.\nIt's not always AI\nMany victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as \"AI-enabled\".\nBut that doesn't necessarily mean criminals are using AOFs like Artex.\nSome hackers might simply be using ordinary AI chatbots for research and translation, much like office workers.\nAnd some incidents don't involve AI at all.\nThe strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers.\nAnd a portion of the ongoing cyber crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so.\nBut there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate.\nIt is making it difficult for defenders to keep up.\n\"The chaos phase of cyber security is here,\" says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (Â£195,000) bounty.\n\"We cannot say that AI is behind every breach we've seen over the past month.\n\"But the conditions for a sustained increase in cyber attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them.\"\n'Bumpy ride' ahead\nThe good news is cyber experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks.\nThe advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools.\nSome cyber security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repeal them in minutes.\nThe head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber defence, but the next period will be a \"bumpy ride\".\nIn the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks.\nAnd while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and y"
+    }
+  ],
+  "item_count": 1
+}

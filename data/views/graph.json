@@ -12299,6 +12299,17 @@
       "name": "humanitarian affairs"
     },
     {
+      "id": "info:item:world:global:2026-12-18-001",
+      "type": "item",
+      "date": "2026-12-18",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking"
+    },
+    {
+      "id": "info:entity:product:Artex",
+      "type": "product",
+      "name": "Artex"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55394,6 +55405,71 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:entity:product:Artex",
+      "relation": "AI offensive framework that triggered the surge"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:entity:company:Anthropic",
+      "relation": "Provider of Claude LLM used by attackers to power Artex agents"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:entity:organization:Department for Work and Pensions (DWP)",
+      "relation": "UK government agency breached in the recent wave"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:entity:organization:European Commission",
+      "relation": "EU executive body reporting AI‑enabled attacks"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:item:world:global:2026-12-17-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "info:item:world:global:2026-12-14-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/misc/agentic AI",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/misc/cybersecurity",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-18-001",
+      "target": "taxonomy/misc/AI regulation",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -56165,9 +56241,15 @@
     },
     {
       "source": "info:entity:company:Anthropic",
-      "target": "info:entity:organization:European Commission",
+      "target": "info:entity:organization:Department for Work and Pensions (DWP)",
       "relation": "co-occurs",
       "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:organization:European Commission",
+      "relation": "co-occurs",
+      "weight": "2"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -56502,6 +56584,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:product:AgentValley",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:product:Artex",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -66107,6 +66195,12 @@
     },
     {
       "source": "info:entity:organization:Department for Work and Pensions (DWP)",
+      "target": "info:entity:organization:European Commission",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Department for Work and Pensions (DWP)",
       "target": "info:entity:organization:Scottish National Party (SNP)",
       "relation": "co-occurs",
       "weight": "1"
@@ -66150,6 +66244,12 @@
     {
       "source": "info:entity:organization:Department for Work and Pensions (DWP)",
       "target": "info:entity:person:Zack Polanski",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Department for Work and Pensions (DWP)",
+      "target": "info:entity:product:Artex",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -66518,6 +66618,12 @@
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:organization:European Commission",
+      "target": "info:entity:product:Artex",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:organization:European Green Party",
