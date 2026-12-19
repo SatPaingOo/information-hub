@@ -1,7 +1,7 @@
 ---
 node: "industry"
 layer: category
-item_count: 448
+item_count: 449
 ---
 
 # industry
@@ -21,6 +21,7 @@ item_count: 448
 
 ## Items
 
+- 2026-12-19 · [[2026-12-19-002-us-soldier-found-guilty-of-wire-fraud-in-400-000-bet-on]] — US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
 - 2026-12-18 · [[2026-12-18-001-chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is]] — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
 - 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather

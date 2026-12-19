@@ -12310,6 +12310,37 @@
       "name": "Artex"
     },
     {
+      "id": "info:item:world:global:2026-12-19-002",
+      "type": "item",
+      "date": "2026-12-19",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster"
+    },
+    {
+      "id": "info:entity:person:Gannon Ken Van Dyke",
+      "type": "person",
+      "name": "Gannon Ken Van Dyke"
+    },
+    {
+      "id": "info:entity:company:Polymarket",
+      "type": "company",
+      "name": "Polymarket"
+    },
+    {
+      "id": "info:entity:person:Nicolás Maduro",
+      "type": "person",
+      "name": "Nicolás Maduro"
+    },
+    {
+      "id": "info:entity:organization:US Army",
+      "type": "organization",
+      "name": "US Army"
+    },
+    {
+      "id": "taxonomy/misc/military ethics",
+      "type": "taxonomy",
+      "name": "military ethics"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55470,6 +55501,71 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:entity:person:Gannon Ken Van Dyke",
+      "relation": "Defendant, US Army Special Forces soldier convicted of wire fraud"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:entity:company:Polymarket",
+      "relation": "Blockchain-based prediction market platform used for bets"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:entity:person:Nicolás Maduro",
+      "relation": "Venezuelan president targeted in raid and subject of bets"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:entity:organization:US Army",
+      "relation": "Employer of defendant; issued post-facto policy banning prediction-market trading"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:item:world:global:2026-12-18-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "info:item:world:global:2026-12-17-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/misc/military ethics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-19-002",
+      "target": "taxonomy/misc/financial regulation",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -59806,6 +59902,24 @@
     {
       "source": "info:entity:company:Palantir",
       "target": "info:entity:person:Tom Watson",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Polymarket",
+      "target": "info:entity:organization:US Army",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Polymarket",
+      "target": "info:entity:person:Gannon Ken Van Dyke",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Polymarket",
+      "target": "info:entity:person:Nicolás Maduro",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -71912,6 +72026,18 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:US Army",
+      "target": "info:entity:person:Gannon Ken Van Dyke",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:US Army",
+      "target": "info:entity:person:Nicolás Maduro",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:US Central Command (Centcom)",
       "target": "info:entity:person:Donald Trump",
       "relation": "co-occurs",
@@ -74740,6 +74866,12 @@
     {
       "source": "info:entity:person:Friedrich Merz",
       "target": "info:entity:region:Russia",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Gannon Ken Van Dyke",
+      "target": "info:entity:person:Nicolás Maduro",
       "relation": "co-occurs",
       "weight": "1"
     },
