@@ -12341,6 +12341,27 @@
       "name": "military ethics"
     },
     {
+      "id": "info:item:world:global:2026-12-21-001",
+      "type": "item",
+      "date": "2026-12-21",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
+    },
+    {
+      "id": "info:entity:organization:Hezbollah",
+      "type": "organization",
+      "name": "Hezbollah"
+    },
+    {
+      "id": "info:entity:person:Naim Qassem",
+      "type": "person",
+      "name": "Naim Qassem"
+    },
+    {
+      "id": "info:entity:person:Michel Issa",
+      "type": "person",
+      "name": "Michel Issa"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55566,6 +55587,71 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:entity:organization:Hezbollah",
+      "relation": "primary actor mobilising protest"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:entity:person:Naim Qassem",
+      "relation": "Hezbollah deputy leader delivering rally speech"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:entity:person:Michel Issa",
+      "relation": "US ambassador targeted by protestors"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
+      "relation": "Iranian backer of Hezbollah"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:item:world:global:2026-12-19-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "info:item:world:global:2026-12-18-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/misc/Geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/misc/Security Policy",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-21-001",
+      "target": "taxonomy/misc/Middle East",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -67844,6 +67930,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:Hezbollah",
+      "target": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Hezbollah",
+      "target": "info:entity:person:Michel Issa",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Hezbollah",
+      "target": "info:entity:person:Naim Qassem",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Home Office",
       "target": "info:entity:organization:Labour Party",
       "relation": "co-occurs",
@@ -68469,6 +68573,12 @@
     },
     {
       "source": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
+      "target": "info:entity:person:Michel Issa",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
       "target": "info:entity:person:Mohammad Ali al‑Hassani",
       "relation": "co-occurs",
       "weight": "1"
@@ -68476,6 +68586,12 @@
     {
       "source": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
       "target": "info:entity:person:Mohsen Mohajeri",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Islamic Revolutionary Guard Corps (IRGC)",
+      "target": "info:entity:person:Naim Qassem",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -75852,6 +75968,12 @@
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
       "weight": "3"
+    },
+    {
+      "source": "info:entity:person:Michel Issa",
+      "target": "info:entity:person:Naim Qassem",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:person:Michel Zecler",
