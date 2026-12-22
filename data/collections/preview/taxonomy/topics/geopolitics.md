@@ -1,7 +1,7 @@
 ---
 node: "geopolitics"
 layer: topic
-item_count: 168
+item_count: 169
 ---
 
 # geopolitics
@@ -25,6 +25,7 @@ item_count: 168
 
 ## Items
 
+- 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand
 - 2026-12-19 · [[2026-12-19-002-us-soldier-found-guilty-of-wire-fraud-in-400-000-bet-on]] — US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
 - 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-14 · [[2026-12-14-003-burnham-says-he-will-call-out-putin-if-he-joins-g20-via]] — Burnham says he will call out Putin if he joins G20 via video

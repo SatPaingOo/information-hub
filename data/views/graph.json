@@ -12362,6 +12362,38 @@
       "name": "Michel Issa"
     },
     {
+      "id": "info:item:world:global:2026-12-22-002",
+      "type": "item",
+      "date": "2026-12-22",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes"
+    },
+    {
+      "id": "taxonomy/misc/policy.defense",
+      "type": "taxonomy",
+      "name": "policy.defense"
+    },
+    {
+      "id": "taxonomy/misc/industry.infrastructure",
+      "type": "taxonomy",
+      "name": "industry.infrastructure"
+    },
+    {
+      "id": "info:item:world:global:2026-12-22-003",
+      "type": "item",
+      "date": "2026-12-22",
+      "title": "Why Canada is asking citizens to keep cash on hand"
+    },
+    {
+      "id": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "type": "organization",
+      "name": "Canada Deposit Insurance Corporation (CDIC)"
+    },
+    {
+      "id": "info:entity:organization:Interac",
+      "type": "organization",
+      "name": "Interac"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55652,6 +55684,141 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:entity:person:Volodymyr Zelensky",
+      "relation": "Ukrainian President, quoted describing Zaporizhzhia as a tormented city"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:entity:person:Vladimir Putin",
+      "relation": "Russian President, recipient of Gerasimov’s frontline proximity claim"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:entity:organization:Ukrainian Armed Forces",
+      "relation": "Defending Zaporizhzhia and maintaining the last Dnipro crossing"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:entity:organization:Kremlin",
+      "relation": "Source of official Russian military statements and strategic directives"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:item:world:global:2026-12-21-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "info:item:world:global:2026-12-19-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/misc/world.geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/misc/policy.defense",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-002",
+      "target": "taxonomy/misc/industry.infrastructure",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:entity:person:Mark Carney",
+      "relation": "Prime Minister of Canada, highlighted AI cyber risk"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:entity:person:François‑Philippe Champagne",
+      "relation": "Finance Minister, issued public reassurance on deposit safety"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "relation": "Deposit insurer that clarified coverage limits"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:entity:organization:Interac",
+      "relation": "Canadian payment network hit by cyber‑attack in November"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:entity:event:G20 summit 2027",
+      "relation": "Forum where Carney proposed international council on technology stability"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:item:world:global:2026-12-22-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "info:item:world:global:2026-12-21-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/topic/world",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/topic/geopolitics",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-22-003",
+      "target": "taxonomy/misc/policy",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -62795,6 +62962,18 @@
     },
     {
       "source": "info:entity:event:G20 summit 2027",
+      "target": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:G20 summit 2027",
+      "target": "info:entity:organization:Interac",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:G20 summit 2027",
       "target": "info:entity:organization:Manchester Central Convention Centre",
       "relation": "co-occurs",
       "weight": "1"
@@ -62808,6 +62987,18 @@
     {
       "source": "info:entity:event:G20 summit 2027",
       "target": "info:entity:person:Donald Trump",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:G20 summit 2027",
+      "target": "info:entity:person:François‑Philippe Champagne",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:event:G20 summit 2027",
+      "target": "info:entity:person:Mark Carney",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -65638,6 +65829,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "target": "info:entity:organization:Interac",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "target": "info:entity:person:François‑Philippe Champagne",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Canada Deposit Insurance Corporation (CDIC)",
+      "target": "info:entity:person:Mark Carney",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:Canadian Armed Forces",
       "target": "info:entity:person:Bruce Pugh",
       "relation": "co-occurs",
@@ -68296,6 +68505,18 @@
       "weight": "2"
     },
     {
+      "source": "info:entity:organization:Interac",
+      "target": "info:entity:person:François‑Philippe Champagne",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Interac",
+      "target": "info:entity:person:Mark Carney",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:International Civil Aviation Organization",
       "target": "info:entity:region:Indonesia",
       "relation": "co-occurs",
@@ -68843,6 +69064,12 @@
     },
     {
       "source": "info:entity:organization:Kremlin",
+      "target": "info:entity:organization:Ukrainian Armed Forces",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Donald Trump",
       "relation": "co-occurs",
       "weight": "2"
@@ -68863,13 +69090,13 @@
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "4"
+      "weight": "5"
     },
     {
       "source": "info:entity:organization:Kremlin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "4"
+      "weight": "5"
     },
     {
       "source": "info:entity:organization:Kremlin",
@@ -72307,13 +72534,13 @@
       "source": "info:entity:organization:Ukrainian Armed Forces",
       "target": "info:entity:person:Vladimir Putin",
       "relation": "co-occurs",
-      "weight": "2"
+      "weight": "3"
     },
     {
       "source": "info:entity:organization:Ukrainian Armed Forces",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "5"
+      "weight": "6"
     },
     {
       "source": "info:entity:organization:Ukrainian Armed Forces",
@@ -74971,7 +75198,7 @@
       "source": "info:entity:person:François‑Philippe Champagne",
       "target": "info:entity:person:Mark Carney",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:person:Friedrich Merz",
@@ -76321,7 +76548,7 @@
       "source": "info:entity:person:Vladimir Putin",
       "target": "info:entity:person:Volodymyr Zelensky",
       "relation": "co-occurs",
-      "weight": "25"
+      "weight": "26"
     },
     {
       "source": "info:entity:person:Vladimir Putin",

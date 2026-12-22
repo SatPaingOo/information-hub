@@ -1,7 +1,7 @@
 ---
 name: "Vladimir Putin"
 entity_type: person
-backlink_count: 35
+backlink_count: 36
 ---
 
 # Vladimir Putin
@@ -10,6 +10,7 @@ backlink_count: 35
 
 ## Referenced by
 
+- 2026-12-22 · [[2026-12-22-002-ukrainians-in-tormented-city-see-life-upended-by-russian]] — Ukrainians in 'tormented city' see life upended by Russian strikes
 - 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap
 - 2026-12-14 · [[2026-12-14-003-burnham-says-he-will-call-out-putin-if-he-joins-g20-via]] — Burnham says he will call out Putin if he joins G20 via video
 - 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
