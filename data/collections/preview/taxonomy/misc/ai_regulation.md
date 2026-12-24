@@ -1,7 +1,7 @@
 ---
 node: "AI Regulation"
 layer: misc
-item_count: 6
+item_count: 7
 ---
 
 # AI Regulation
@@ -15,6 +15,7 @@ item_count: 6
 
 ## Items
 
+- 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-18 · [[2026-12-18-001-chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is]] — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
 - 2026-12-04 · [[2026-12-04-001-china-seeks-to-regulate-relationships-between-humans-and]] — China seeks to regulate relationships between humans and robots
 - 2026-11-07 · [[2026-11-07-001-ai-stocks-climb-after-trillions-wiped-from-market-values]] — AI stocks climb after trillions wiped from market values

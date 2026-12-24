@@ -1,7 +1,7 @@
 ---
 name: "Anthropic"
 entity_type: company
-backlink_count: 121
+backlink_count: 122
 ---
 
 # Anthropic
@@ -10,6 +10,7 @@ backlink_count: 121
 
 ## Referenced by
 
+- 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-18 · [[2026-12-18-001-chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is]] — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
 - 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns

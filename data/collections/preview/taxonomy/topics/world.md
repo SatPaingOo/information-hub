@@ -1,7 +1,7 @@
 ---
 node: "world"
 layer: topic
-item_count: 406
+item_count: 407
 ---
 
 # world
@@ -17,6 +17,7 @@ item_count: 406
 
 ## Items
 
+- 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-22 · [[2026-12-22-002-ukrainians-in-tormented-city-see-life-upended-by-russian]] — Ukrainians in 'tormented city' see life upended by Russian strikes
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand

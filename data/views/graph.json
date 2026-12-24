@@ -12394,6 +12394,47 @@
       "name": "Interac"
     },
     {
+      "id": "info:item:world:global:2026-12-24-001",
+      "type": "item",
+      "date": "2026-12-24",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says"
+    },
+    {
+      "id": "info:entity:organization:METR",
+      "type": "organization",
+      "name": "METR"
+    },
+    {
+      "id": "info:entity:person:Sam McCandlish",
+      "type": "person",
+      "name": "Sam McCandlish"
+    },
+    {
+      "id": "info:entity:person:Samuel Marks",
+      "type": "person",
+      "name": "Samuel Marks"
+    },
+    {
+      "id": "info:entity:person:Peter Barnett",
+      "type": "person",
+      "name": "Peter Barnett"
+    },
+    {
+      "id": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "type": "organization",
+      "name": "Machine Intelligence Research Institute (MIRI)"
+    },
+    {
+      "id": "info:entity:person:Neel Nanda",
+      "type": "person",
+      "name": "Neel Nanda"
+    },
+    {
+      "id": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "type": "person",
+      "name": "Dr Seán Ó hÉigeartaigh"
+    },
+    {
       "id": "taxonomy/region/asia",
       "type": "taxonomy",
       "layer": "region",
@@ -55819,6 +55860,111 @@
       "relation": "relates"
     },
     {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:company:Anthropic",
+      "relation": "Subject of the METR safety assessment; operates the internal agent fleets examined"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:organization:METR",
+      "relation": "Independent AI safety group that conducted the two assessments"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:model:Claude",
+      "relation": "Anthropic's model family, used internally by agent fleets; consumer behaviour was outside scope"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "Anthropic co-founder who acknowledged controls were not 'fully robust'"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "Anthropic scalable oversight lead who 'moderately disagreed' with METR's conclusions"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "MIRI senior researcher who called Anthropic 'unjustifiably reckless'"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "AI safety research organisation whose researcher criticised Anthropic's posture"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "Former Google DeepMind interpretability lead who framed the issue as industry-wide"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "relation": "University of Cambridge AI programme director who called for mandated oversight"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:concept:Agentic AI",
+      "relation": "The class of internal multi-agent systems at the centre of the findings"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:entity:concept:AI regulation",
+      "relation": "Policy domain likely to absorb the report's call for mandated third-party access"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:item:world:global:2026-12-22-002",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:item:world:global:2026-12-22-003",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "info:item:world:global:2026-12-21-001",
+      "relation": "related"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/topic/world",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/region/global",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/category/policy",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/category/industry",
+      "relation": "classified_in"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/misc/Artificial Intelligence (AI)",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/misc/Agentic AI",
+      "relation": "relates"
+    },
+    {
+      "source": "info:item:world:global:2026-12-24-001",
+      "target": "taxonomy/misc/AI regulation",
+      "relation": "relates"
+    },
+    {
       "source": "taxonomy/region/asia",
       "target": "taxonomy/region/myanmar",
       "relation": "parent_of"
@@ -56310,7 +56456,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:concept:AI regulation",
       "relation": "co-occurs",
-      "weight": "1"
+      "weight": "2"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -56322,7 +56468,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:concept:Agentic AI",
       "relation": "co-occurs",
-      "weight": "9"
+      "weight": "10"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -56424,7 +56570,7 @@
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:model:Claude",
       "relation": "co-occurs",
-      "weight": "6"
+      "weight": "7"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -56626,6 +56772,18 @@
     },
     {
       "source": "info:entity:company:Anthropic",
+      "target": "info:entity:organization:METR",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
       "target": "info:entity:organization:National Transportation Safety Board (NTSB)",
       "relation": "co-occurs",
       "weight": "1"
@@ -56735,6 +56893,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:person:Dr Matthias Huss",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56860,6 +57024,12 @@
     },
     {
       "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
       "target": "info:entity:person:Nidal Hasan",
       "relation": "co-occurs",
       "weight": "1"
@@ -56873,6 +57043,12 @@
     {
       "source": "info:entity:company:Anthropic",
       "target": "info:entity:person:Pete Hegseth",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Peter Barnett",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -56893,6 +57069,18 @@
       "target": "info:entity:person:Sam Altman",
       "relation": "co-occurs",
       "weight": "10"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:company:Anthropic",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:company:Anthropic",
@@ -60832,13 +61020,67 @@
     },
     {
       "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:concept:Agentic AI",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
       "target": "info:entity:concept:Recursive self‑improvement",
       "relation": "co-occurs",
       "weight": "1"
     },
     {
       "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:model:Claude",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:organization:METR",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
       "target": "info:entity:person:Brad Smith",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:AI regulation",
+      "target": "info:entity:person:Samuel Marks",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -61096,6 +61338,12 @@
     },
     {
       "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:model:Claude",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
       "target": "info:entity:model:Claude Opus 4.6",
       "relation": "co-occurs",
       "weight": "1"
@@ -61180,6 +61428,18 @@
     },
     {
       "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:organization:METR",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
       "target": "info:entity:organization:OpenAI",
       "relation": "co-occurs",
       "weight": "2"
@@ -61216,7 +61476,25 @@
     },
     {
       "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
       "target": "info:entity:person:Jensen Huang",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:person:Peter Barnett",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -61225,6 +61503,18 @@
       "target": "info:entity:person:Sam Altman",
       "relation": "co-occurs",
       "weight": "2"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:concept:Agentic AI",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "co-occurs",
+      "weight": "1"
     },
     {
       "source": "info:entity:concept:Agentic AI",
@@ -63370,6 +63660,18 @@
     },
     {
       "source": "info:entity:model:Claude",
+      "target": "info:entity:organization:METR",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
       "target": "info:entity:organization:OpenAI",
       "relation": "co-occurs",
       "weight": "1"
@@ -63377,6 +63679,12 @@
     {
       "source": "info:entity:model:Claude",
       "target": "info:entity:person:Amjad Masad",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -63395,6 +63703,30 @@
     {
       "source": "info:entity:model:Claude",
       "target": "info:entity:person:Jensen Huang",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:model:Claude",
+      "target": "info:entity:person:Samuel Marks",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -69651,6 +69983,42 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:METR",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:organization:MIT",
       "target": "info:entity:person:Eunice Yiu",
       "relation": "co-occurs",
@@ -69683,6 +70051,36 @@
     {
       "source": "info:entity:organization:MS NOW",
       "target": "info:entity:person:Xi Jinping",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "target": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:organization:Machine Intelligence Research Institute (MIRI)",
+      "target": "info:entity:person:Samuel Marks",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -74937,6 +75335,30 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "target": "info:entity:person:Neel Nanda",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Dr Seán Ó hÉigeartaigh",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:person:Dr. Rajeev Lochan",
       "target": "info:entity:region:Uttarakhand",
       "relation": "co-occurs",
@@ -76275,6 +76697,24 @@
       "weight": "1"
     },
     {
+      "source": "info:entity:person:Neel Nanda",
+      "target": "info:entity:person:Peter Barnett",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Neel Nanda",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Neel Nanda",
+      "target": "info:entity:person:Samuel Marks",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
       "source": "info:entity:person:Nicolas Sarkozy",
       "target": "info:entity:person:Ziad Takieddine",
       "relation": "co-occurs",
@@ -76325,6 +76765,18 @@
     {
       "source": "info:entity:person:Pete Hegseth",
       "target": "info:entity:person:Thomas Massie",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Peter Barnett",
+      "target": "info:entity:person:Sam McCandlish",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Peter Barnett",
+      "target": "info:entity:person:Samuel Marks",
       "relation": "co-occurs",
       "weight": "1"
     },
@@ -76421,6 +76873,12 @@
     {
       "source": "info:entity:person:Sam Altman",
       "target": "info:entity:region:United Arab Emirates",
+      "relation": "co-occurs",
+      "weight": "1"
+    },
+    {
+      "source": "info:entity:person:Sam McCandlish",
+      "target": "info:entity:person:Samuel Marks",
       "relation": "co-occurs",
       "weight": "1"
     },

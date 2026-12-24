@@ -1,7 +1,7 @@
 ---
 name: "Claude"
 entity_type: model
-backlink_count: 9
+backlink_count: 10
 ---
 
 # Claude
@@ -10,6 +10,7 @@ backlink_count: 9
 
 ## Referenced by
 
+- 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-03 · [[2026-12-03-002-silixon-bridging-the-gap-between-llm-reasoning-and]] — siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing
 - 2026-11-05 · [[2026-11-05-006-render-sandboxes-a-cloud-native-playground-for-agentic-ai]] — Render Sandboxes – A Cloud‑Native Playground for Agentic AI
 - 2026-10-22 · [[2026-10-22-007-nimbalyst-wiki-agentic-ai-powered-knowledge-management-for]] — Nimbalyst Wiki – Agentic AI‑Powered Knowledge Management for Teams

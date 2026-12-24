@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 670
+item_count: 671
 ---
 
 # Global
@@ -25,6 +25,7 @@ item_count: 670
 
 ## Items
 
+- 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-22 · [[2026-12-22-002-ukrainians-in-tormented-city-see-life-upended-by-russian]] — Ukrainians in 'tormented city' see life upended by Russian strikes
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand
 - 2026-12-21 · [[2026-12-21-001-tens-of-thousands-of-hezbollah-supporters-stage-mass]] — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
