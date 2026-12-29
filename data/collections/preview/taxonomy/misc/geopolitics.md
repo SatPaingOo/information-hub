@@ -1,7 +1,7 @@
 ---
 node: "Geopolitics"
 layer: misc
-item_count: 32
+item_count: 33
 ---
 
 # Geopolitics
@@ -15,6 +15,7 @@ item_count: 32
 
 ## Items
 
+- 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-21 · [[2026-12-21-001-tens-of-thousands-of-hezbollah-supporters-stage-mass]] — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns
 - 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM

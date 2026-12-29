@@ -1,7 +1,7 @@
 ---
 node: "industry"
 layer: category
-item_count: 453
+item_count: 454
 ---
 
 # industry
@@ -21,6 +21,7 @@ item_count: 453
 
 ## Items
 
+- 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-22 · [[2026-12-22-002-ukrainians-in-tormented-city-see-life-upended-by-russian]] — Ukrainians in 'tormented city' see life upended by Russian strikes
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand

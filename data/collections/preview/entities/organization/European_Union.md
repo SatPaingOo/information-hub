@@ -1,7 +1,7 @@
 ---
 name: "European Union"
 entity_type: organization
-backlink_count: 26
+backlink_count: 27
 ---
 
 # European Union
@@ -10,6 +10,7 @@ backlink_count: 26
 
 ## Referenced by
 
+- 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-11-21 · [[2026-11-21-003-uk-to-explore-even-closer-ties-with-eu-after-agreeing-deal]] — UK to explore even closer ties with EU after agreeing deal, says Burnham
 - 2026-11-16 · [[2026-11-16-003-five-eu-countries-announce-migrant-deportation-centre-in]] — Five EU countries announce migrant deportation centre in Rwanda

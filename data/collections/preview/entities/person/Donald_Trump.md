@@ -1,7 +1,7 @@
 ---
 name: "Donald Trump"
 entity_type: person
-backlink_count: 88
+backlink_count: 89
 ---
 
 # Donald Trump
@@ -10,6 +10,7 @@ backlink_count: 88
 
 ## Referenced by
 
+- 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-12 · [[2026-12-12-004-ukraine-and-russia-signal-support-for-trump-backed]] — Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
 - 2026-11-22 · [[2026-11-22-003-fbi-reportedly-investigating-apparent-hack-of-its-criminal]] — FBI reportedly investigating apparent hack of its criminal database
 - 2026-11-11 · [[2026-11-11-003-us-house-blocks-bid-to-impeach-defence-secretary-pete]] — US House blocks bid to impeach Defence Secretary Pete Hegseth, for now
