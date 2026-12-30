@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 672
+item_count: 673
 ---
 
 # Global
@@ -25,6 +25,7 @@ item_count: 672
 
 ## Items
 
+- 2026-12-30 · [[2026-12-30-002-cuba-backlash-at-un-puts-distance-between-us-and-european]] — Cuba backlash at UN puts distance between US and European allies
 - 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
 - 2026-12-22 · [[2026-12-22-002-ukrainians-in-tormented-city-see-life-upended-by-russian]] — Ukrainians in 'tormented city' see life upended by Russian strikes

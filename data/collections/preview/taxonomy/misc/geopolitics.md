@@ -1,7 +1,7 @@
 ---
 node: "Geopolitics"
 layer: misc
-item_count: 33
+item_count: 34
 ---
 
 # Geopolitics
@@ -15,6 +15,7 @@ item_count: 33
 
 ## Items
 
+- 2026-12-30 · [[2026-12-30-002-cuba-backlash-at-un-puts-distance-between-us-and-european]] — Cuba backlash at UN puts distance between US and European allies
 - 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-21 · [[2026-12-21-001-tens-of-thousands-of-hezbollah-supporters-stage-mass]] — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns

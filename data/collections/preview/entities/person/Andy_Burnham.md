@@ -1,7 +1,7 @@
 ---
 name: "Andy Burnham"
 entity_type: person
-backlink_count: 86
+backlink_count: 87
 ---
 
 # Andy Burnham
@@ -10,6 +10,7 @@ backlink_count: 86
 
 ## Referenced by
 
+- 2026-12-30 · [[2026-12-30-002-cuba-backlash-at-un-puts-distance-between-us-and-european]] — Cuba backlash at UN puts distance between US and European allies
 - 2026-12-14 · [[2026-12-14-003-burnham-says-he-will-call-out-putin-if-he-joins-g20-via]] — Burnham says he will call out Putin if he joins G20 via video
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-11-21 · [[2026-11-21-003-uk-to-explore-even-closer-ties-with-eu-after-agreeing-deal]] — UK to explore even closer ties with EU after agreeing deal, says Burnham
