@@ -1,7 +1,7 @@
 ---
 node: "Middle East"
 layer: misc
-item_count: 12
+item_count: 13
 ---
 
 # Middle East
@@ -16,6 +16,7 @@ item_count: 12
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-005-iran-warns-it-is-locked-and-loaded-as-trump-reportedly]] — Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes
 - 2026-12-21 · [[2026-12-21-001-tens-of-thousands-of-hezbollah-supporters-stage-mass]] — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 - 2026-12-08 · [[2026-12-08-001-eisenkot-in-talks-to-broaden-coalition-ahead-of-vote-that]] — Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM
 - 2026-10-24 · [[2026-10-24-002-seven-shot-dead-by-gunmen-at-church-funeral-in-jordan]] — Seven shot dead by gunmen at church funeral in Jordan, officials say

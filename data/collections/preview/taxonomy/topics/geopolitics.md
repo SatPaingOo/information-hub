@@ -1,7 +1,7 @@
 ---
 node: "geopolitics"
 layer: topic
-item_count: 169
+item_count: 171
 ---
 
 # geopolitics
@@ -25,6 +25,8 @@ item_count: 169
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-001-at-least-60-dead-after-avalanche-buries-kashmir-village]] — At least 60 dead after avalanche buries Kashmir village
+- 2027-01-01 · [[2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat]] — New UK-funded French task force to target small boat crossings from remote spots
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand
 - 2026-12-19 · [[2026-12-19-002-us-soldier-found-guilty-of-wire-fraud-in-400-000-bet-on]] — US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
 - 2026-12-17 · [[2026-12-17-002-us-envoys-kushner-and-witkoff-attend-largest-ukraine]] — US envoys Kushner and Witkoff attend largest Ukraine‑Russia prisoner swap

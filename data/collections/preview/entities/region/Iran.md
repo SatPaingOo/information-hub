@@ -1,15 +1,16 @@
 ---
 name: "Iran"
-entity_type: organization
-backlink_count: 13
+entity_type: region
+backlink_count: 14
 ---
 
 # Iran
 
-*Type: organization*
+*Type: region*
 
 ## Referenced by
 
+- 2027-01-01 · [[2027-01-01-005-iran-warns-it-is-locked-and-loaded-as-trump-reportedly]] — Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes
 - 2026-11-09 · [[2026-11-09-008-aramco-tower-hit-in-heart-of-saudi-capital-as-houthis]] — Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes
 - 2026-11-05 · [[2026-11-05-005-time-to-focus-on-cost-of-living-says-pm-after-us-election]] — Time to focus on cost of living, says PM after US election results
 - 2026-10-12 · [[2026-10-12-002-one-killed-11-injured-in-second-houthi-strike-on-riyadh]] — One killed, 11 injured in second Houthi strike on Riyadh airport in two days

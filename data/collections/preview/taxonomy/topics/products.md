@@ -1,7 +1,7 @@
 ---
 node: "products"
 layer: topic
-item_count: 111
+item_count: 112
 ---
 
 # products
@@ -16,6 +16,7 @@ item_count: 111
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-008-0security]] — 0security
 - 2026-12-03 · [[2026-12-03-002-silixon-bridging-the-gap-between-llm-reasoning-and]] — siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing
 - 2026-12-03 · [[2026-12-03-002-silixon-bridging-the-gap-between-llm-reasoning-and]] — siliXon: Bridging the Gap Between LLM Reasoning and Hardware Manufacturing
 - 2026-11-18 · [[2026-11-18-006-rankspot-pay-as-you-go-seo-and-ai-search-execution-layer]] — RankSpot – Pay‑as‑you‑go SEO and AI Search execution layer for agents

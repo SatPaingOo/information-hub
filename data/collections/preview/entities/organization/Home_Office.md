@@ -1,7 +1,7 @@
 ---
 name: "Home Office"
 entity_type: organization
-backlink_count: 5
+backlink_count: 6
 ---
 
 # Home Office
@@ -10,6 +10,7 @@ backlink_count: 5
 
 ## Referenced by
 
+- 2027-01-01 · [[2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat]] — New UK-funded French task force to target small boat crossings from remote spots
 - 2026-11-14 · [[2026-11-14-008-firm-offers-to-fake-artworks-for-wealthy-migrants-seeking]] — Firm offers to fake artworks for wealthy migrants seeking UK 'talent' visas - BBC investigation
 - 2026-11-04 · [[2026-11-04-005-mahmood-refuses-to-put-cost-on-care-worker-settlement]] — Mahmood refuses to put cost on care worker settlement climbdown
 - 2026-11-03 · [[2026-11-03-004-labour-mps-pull-their-punches-on-immigration-changes]] — Labour MPs pull their punches on immigration changes

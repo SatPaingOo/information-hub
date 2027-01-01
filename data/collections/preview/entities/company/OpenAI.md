@@ -1,7 +1,7 @@
 ---
 name: "OpenAI"
 entity_type: company
-backlink_count: 209
+backlink_count: 210
 ---
 
 # OpenAI
@@ -10,6 +10,7 @@ backlink_count: 209
 
 ## Referenced by
 
+- 2027-01-01 · [[2027-01-01-008-0security]] — 0security
 - 2026-12-14 · [[2026-12-14-001-china-earthquake-kills-61-as-rescuers-search-for-survivors]] — China earthquake kills 61 as rescuers search for survivors in freezing weather
 - 2026-12-13 · [[2026-12-13-001-volunteers-give-mattresses-and-food-to-those-displaced-by]] — Volunteers give mattresses and food to those displaced by Serbian blast
 - 2026-12-09 · [[2026-12-09-001-world-on-borrowed-time-with-ai-safety-microsoft-warns]] — World on borrowed time with AI safety, Microsoft warns

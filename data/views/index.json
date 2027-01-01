@@ -1,5 +1,204 @@
 [
   {
+    "id": "info:item:world:global:2027-01-01-001",
+    "key": "2027-01-01-001",
+    "date": "2027-01-01",
+    "collection": "world-news",
+    "content_type": "digest",
+    "topic": "world",
+    "region": "global",
+    "categories": [
+      "policy",
+      "industry"
+    ],
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "tldr": "A massive avalanche in the Gurez valley of Indian‑administered Kashmir has killed at least 60 people, buried homes and stranded residents. Extreme weather hampers rescue, while the disaster raises humanitarian, geopolitical and climate‑risk concerns across the region.",
+    "source": "feeds.bbci.co.uk",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "entities": [
+      "Jitendra Singh",
+      "National Disaster Response Force (NDRF)",
+      "Gurez valley"
+    ],
+    "tags": [
+      "avalanche",
+      "Kashmir",
+      "disaster response",
+      "climate change",
+      "geopolitics",
+      "Line of Control",
+      "tourism"
+    ],
+    "word_count": 754,
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "verify": "lexical",
+    "file": "collections/data-set/2027-01-01-001-at-least-60-dead-after-avalanche-buries-kashmir-village.json"
+  },
+  {
+    "id": "info:item:politics:global:2027-01-01-004",
+    "key": "2027-01-01-004",
+    "date": "2027-01-01",
+    "collection": "politics",
+    "content_type": "digest",
+    "topic": "politics",
+    "region": "global",
+    "categories": [
+      "policy"
+    ],
+    "title": "New UK-funded French task force to target small boat crossings from remote spots",
+    "tldr": "The UK Home Office has announced a new French police task force based in Normandy to intercept 'taxi boats' launching small boat crossings from remote stretches of the French coast. The unit is funded through the UK-France payment-by-results agreement, part of more than £660m London is paying Paris over three years, and follows a near-40% drop in arrivals in 2026. The move signals a shift from defending the Calais-Dunkirk corridor to chasing smuggling networks westward along the Channel.",
+    "source": "feeds.bbci.co.uk",
+    "source_url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+    "entities": [
+      "Home Office",
+      "French police",
+      "Normandy",
+      "France",
+      "United Kingdom",
+      "UK-France payment-by-results agreement"
+    ],
+    "tags": [
+      "small boats",
+      "Channel crossings",
+      "UK-France relations",
+      "migration enforcement",
+      "Home Office",
+      "people smuggling",
+      "border policy",
+      "payment-by-results",
+      "Normandy",
+      "asylum policy"
+    ],
+    "word_count": 1203,
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "verify": "lexical",
+    "file": "collections/data-set/2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat.json"
+  },
+  {
+    "id": "info:item:world:global:2027-01-01-005",
+    "key": "2027-01-01-005",
+    "date": "2027-01-01",
+    "collection": "world-news",
+    "content_type": "digest",
+    "topic": "world",
+    "region": "global",
+    "categories": [
+      "policy",
+      "industry"
+    ],
+    "title": "Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes",
+    "tldr": "Iran's foreign minister Abbas Araghchi declared his armed forces 'locked and loaded' after US outlets reported Donald Trump met his national security team to weigh a fresh round of major strikes. Oil markets reacted immediately, with Brent jumping above $89 a barrel. The episode exposes how a collapsed June ceasefire, a US naval blockade and attacks on Hormuz shipping have left Washington and Tehran in a coercive stalemate with no clear off-ramp.",
+    "source": "feeds.bbci.co.uk",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "entities": [
+      "Donald Trump",
+      "Abbas Araghchi",
+      "Gadi Eisenkot",
+      "Pete Hegseth",
+      "Dan Caine",
+      "JD Vance",
+      "Scott Bessent",
+      "Esmail Baqai",
+      "Strait of Hormuz",
+      "Iran",
+      "Israel",
+      "New York Times",
+      "Axios",
+      "Oil Prices"
+    ],
+    "tags": [
+      "Iran",
+      "United States",
+      "Strait of Hormuz",
+      "oil prices",
+      "military escalation",
+      "sanctions",
+      "naval blockade",
+      "Middle East",
+      "diplomacy",
+      "energy security"
+    ],
+    "word_count": 1202,
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "verify": "lexical",
+    "file": "collections/data-set/2027-01-01-005-iran-warns-it-is-locked-and-loaded-as-trump-reportedly.json"
+  },
+  {
+    "id": "info:item:world:global:2027-01-01-006",
+    "key": "2027-01-01-006",
+    "date": "2027-01-01",
+    "collection": "world-news",
+    "content_type": "digest",
+    "topic": "world",
+    "region": "global",
+    "categories": [
+      "policy",
+      "industry"
+    ],
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "tldr": "President Donald Trump has increased tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, effective in one week, escalating a trade dispute that threatens the deeply integrated North American automotive sector. Canadian Prime Minister Mark Carney denounced the move as a violation of the USMCA/CUSMA agreement, warning of harm to over 1.9 million auto workers across the three nations. The White House framed the hike as a response to Canadian retaliation and a bid to level the playing field, while industry analysts predict further production cuts and job losses.",
+    "source": "feeds.bbci.co.uk",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "entities": [
+      "Donald Trump",
+      "Mark Carney",
+      "Stellantis",
+      "USMCA/CUSMA",
+      "North America"
+    ],
+    "tags": [
+      "trade war",
+      "tariffs",
+      "automotive industry",
+      "USMCA",
+      "Canada-US relations",
+      "North American supply chain",
+      "protectionism"
+    ],
+    "word_count": 1113,
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "verify": "lexical",
+    "file": "collections/data-set/2027-01-01-006-trump-raises-us-auto-tariffs-on-canada-in-trade-war.json"
+  },
+  {
+    "id": "info:item:products:global:2027-01-01-008",
+    "key": "2027-01-01-008",
+    "date": "2027-01-01",
+    "collection": "products",
+    "content_type": "article",
+    "topic": "products",
+    "region": "global",
+    "categories": [
+      "product"
+    ],
+    "title": "0security",
+    "tldr": "0security launches an open‑source platform of AI agents that automatically discover and remediate security vulnerabilities in codebases. By combining agentic AI reasoning with large‑language‑model (LLM) powered analysis, the tool aims to reduce the mean‑time‑to‑patch for developers and security teams worldwide.",
+    "source": "producthunt.com",
+    "source_url": "https://www.producthunt.com/products/0security",
+    "entities": [
+      "0security",
+      "OpenAI",
+      "Anthropic",
+      "Google"
+    ],
+    "tags": [
+      "agentic AI",
+      "open-source",
+      "security automation",
+      "LLM",
+      "DevSecOps"
+    ],
+    "word_count": 767,
+    "provider": "openrouter",
+    "model": "openrouter/free",
+    "verify": "lexical",
+    "file": "collections/data-set/2027-01-01-008-0security.json"
+  },
+  {
     "id": "info:item:world:global:2026-12-30-002",
     "key": "2026-12-30-002",
     "date": "2026-12-30",

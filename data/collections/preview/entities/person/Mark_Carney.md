@@ -1,7 +1,7 @@
 ---
 name: "Mark Carney"
 entity_type: person
-backlink_count: 12
+backlink_count: 13
 ---
 
 # Mark Carney
@@ -10,6 +10,7 @@ backlink_count: 12
 
 ## Referenced by
 
+- 2027-01-01 · [[2027-01-01-006-trump-raises-us-auto-tariffs-on-canada-in-trade-war]] — Trump raises US auto tariffs on Canada in trade war escalation
 - 2026-12-22 · [[2026-12-22-003-why-canada-is-asking-citizens-to-keep-cash-on-hand]] — Why Canada is asking citizens to keep cash on hand
 - 2026-11-05 · [[2026-11-05-002-us-midterm-results-a-victory-for-canadians-hopeful-of]] — US midterm results a 'victory' for Canadians hopeful of tariff relief
 - 2026-10-19 · [[2026-10-19-003-major-fire-at-canada-military-base-leaves-four-dead-dozens]] — Major fire at Canada military base leaves four dead, dozens injured

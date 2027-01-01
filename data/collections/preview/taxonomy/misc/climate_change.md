@@ -1,7 +1,7 @@
 ---
 node: "Climate Change"
 layer: misc
-item_count: 7
+item_count: 8
 ---
 
 # Climate Change
@@ -16,6 +16,7 @@ item_count: 7
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-001-at-least-60-dead-after-avalanche-buries-kashmir-village]] — At least 60 dead after avalanche buries Kashmir village
 - 2026-10-23 · [[2026-10-23-007-uk-to-draft-in-military-aircraft-to-fight-wildfires]] — UK to draft in military aircraft to fight wildfires, Burnham says
 - 2026-10-21 · [[2026-10-21-004-uk-government-expected-to-approve-jackdaw-gas-field]] — UK government expected to approve Jackdaw gas field
 - 2026-10-07 · [[2026-10-07-002-a-beautiful-himalayan-bird-is-changing-its-voice-due-to]] — A beautiful Himalayan bird is changing its voice due to human activity, research shows

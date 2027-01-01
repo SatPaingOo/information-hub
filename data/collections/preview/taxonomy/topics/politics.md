@@ -1,7 +1,7 @@
 ---
 node: "politics"
 layer: topic
-item_count: 223
+item_count: 225
 ---
 
 # politics
@@ -17,6 +17,8 @@ item_count: 223
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat]] — New UK-funded French task force to target small boat crossings from remote spots
+- 2027-01-01 · [[2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat]] — New UK-funded French task force to target small boat crossings from remote spots
 - 2026-12-05 · [[2026-12-05-004-number-of-places-for-each-country-under-uk-eu-youth-travel]] — Number of places for each country under UK-EU youth travel scheme revealed
 - 2026-12-01 · [[2026-12-01-005-andy-burnham-calls-for-global-ai-security-pact-ahead-of]] — Andy Burnham Calls for Global AI Security Pact Ahead of 2027 Manchester G20
 - 2026-11-21 · [[2026-11-21-003-uk-to-explore-even-closer-ties-with-eu-after-agreeing-deal]] — UK to explore even closer ties with EU after agreeing deal, says Burnham

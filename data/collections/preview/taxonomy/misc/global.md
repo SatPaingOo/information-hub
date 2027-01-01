@@ -1,7 +1,7 @@
 ---
 node: "Global"
 layer: misc
-item_count: 673
+item_count: 678
 ---
 
 # Global
@@ -25,6 +25,11 @@ item_count: 673
 
 ## Items
 
+- 2027-01-01 · [[2027-01-01-001-at-least-60-dead-after-avalanche-buries-kashmir-village]] — At least 60 dead after avalanche buries Kashmir village
+- 2027-01-01 · [[2027-01-01-004-new-uk-funded-french-task-force-to-target-small-boat]] — New UK-funded French task force to target small boat crossings from remote spots
+- 2027-01-01 · [[2027-01-01-005-iran-warns-it-is-locked-and-loaded-as-trump-reportedly]] — Iran warns it is 'locked and loaded' as Trump reportedly weighs major US strikes
+- 2027-01-01 · [[2027-01-01-006-trump-raises-us-auto-tariffs-on-canada-in-trade-war]] — Trump raises US auto tariffs on Canada in trade war escalation
+- 2027-01-01 · [[2027-01-01-008-0security]] — 0security
 - 2026-12-30 · [[2026-12-30-002-cuba-backlash-at-un-puts-distance-between-us-and-european]] — Cuba backlash at UN puts distance between US and European allies
 - 2026-12-29 · [[2026-12-29-002-trump-refuses-to-sign-ai-chip-export-bill-warning-of]] — Trump refuses to sign AI chip export bill, warning of damage to US-China ties and Taiwan risk
 - 2026-12-24 · [[2026-12-24-001-anthropic-s-internal-ai-agents-could-cheat-safety-controls]] — Anthropic's internal AI agents could cheat safety controls, report says
