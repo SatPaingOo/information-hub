@@ -58,7 +58,7 @@
     "tokens_used": 52049,
     "items": 4,
     "calls": 9,
-    "errors": 550,
+    "errors": 1270,
     "cooldown_until": "2027-01-01T02:05:01+00:00",
     "models": {
       "dots-studio/dots-3-note-preview:free": {
@@ -460,10 +460,10 @@
       "nvidia/nemotron-3.5-super-vl:free": {
         "calls": 0,
         "items": 0,
-        "errors": 13304,
-        "consecutive_failures": 13304,
+        "errors": 13384,
+        "consecutive_failures": 13384,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:45+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -515,10 +515,10 @@
       "liquid/lfm-3-1.7b:free": {
         "calls": 0,
         "items": 0,
-        "errors": 12911,
-        "consecutive_failures": 12911,
+        "errors": 12991,
+        "consecutive_failures": 12991,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:45+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -548,10 +548,10 @@
       "particle-ai/particle-1:free": {
         "calls": 0,
         "items": 0,
-        "errors": 9063,
-        "consecutive_failures": 9063,
+        "errors": 9143,
+        "consecutive_failures": 9143,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -581,10 +581,10 @@
       "recursive/flint-v1.1:free": {
         "calls": 0,
         "items": 0,
-        "errors": 8833,
-        "consecutive_failures": 8833,
+        "errors": 8913,
+        "consecutive_failures": 8913,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -592,10 +592,10 @@
       "~recursive/flint-latest:free": {
         "calls": 0,
         "items": 0,
-        "errors": 8833,
-        "consecutive_failures": 8833,
+        "errors": 8913,
+        "consecutive_failures": 8913,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:49+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -625,10 +625,10 @@
       "z-ai/glm-5.3:free": {
         "calls": 0,
         "items": 0,
-        "errors": 6563,
-        "consecutive_failures": 6563,
+        "errors": 6643,
+        "consecutive_failures": 6643,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:49+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -636,10 +636,10 @@
       "~z-ai/glm-latest:free": {
         "calls": 0,
         "items": 0,
-        "errors": 6563,
-        "consecutive_failures": 6563,
+        "errors": 6643,
+        "consecutive_failures": 6643,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:49+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -658,10 +658,10 @@
       "google/lyria-4": {
         "calls": 0,
         "items": 0,
-        "errors": 6325,
-        "consecutive_failures": 6325,
+        "errors": 6405,
+        "consecutive_failures": 6405,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:45+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -669,10 +669,10 @@
       "prime-intellect/intellect-4:free": {
         "calls": 0,
         "items": 0,
-        "errors": 5102,
-        "consecutive_failures": 5102,
+        "errors": 5182,
+        "consecutive_failures": 5182,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:46+00:00",
+        "last_health_check": "2027-01-01T08:00:48+00:00",
         "latency_ms": null,
         "supports_json": true,
         "cooldown_until": null
@@ -684,30 +684,30 @@
     "tokens_used": 0,
     "items": 0,
     "calls": 0,
-    "errors": 2,
-    "cooldown_until": "2027-01-01T02:06:20+00:00",
+    "errors": 4,
+    "cooldown_until": "2027-01-01T08:01:23+00:00",
     "models": {
       "gemini-3.5-flash-lite": {
         "calls": 0,
         "items": 0,
-        "errors": 259,
-        "consecutive_failures": 1,
+        "errors": 260,
+        "consecutive_failures": 2,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:47+00:00",
+        "last_health_check": "2027-01-01T08:00:50+00:00",
         "latency_ms": null,
         "supports_json": true,
-        "cooldown_until": "2027-01-01T02:06:17+00:00"
+        "cooldown_until": "2027-01-01T08:01:50+00:00"
       },
       "gemini-3.5-flash": {
         "calls": 0,
         "items": 0,
-        "errors": 259,
-        "consecutive_failures": 1,
+        "errors": 260,
+        "consecutive_failures": 2,
         "healthy": true,
-        "last_health_check": "2027-01-01T02:05:50+00:00",
+        "last_health_check": "2027-01-01T08:00:53+00:00",
         "latency_ms": null,
         "supports_json": true,
-        "cooldown_until": "2027-01-01T02:06:20+00:00"
+        "cooldown_until": "2027-01-01T08:01:53+00:00"
       }
     }
   }
