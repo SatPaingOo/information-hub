@@ -1,0 +1,102 @@
+2027-01-02 03:19:10,079 ERROR [world-news] select failed: HTTP 404: {"error":{"message":"cohere/north-mini-code:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2027-01-02 03:19:10,139 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2027-01-02 03:19:10,623 ERROR [world-news] generate error: HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `org_01jxveatz8fq4azf0y0459c1xd` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8289, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https
+2027-01-02 03:19:13,686 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2027-01-02 03:19:19,752 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"poolside/laguna-s-2.1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2027-01-02 03:19:28,981 ERROR [world-news] generate error: HTTP 404: {"error":{"message":"poolside/laguna-xs-2.1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models","code":404},"user_id":"user_2mqLaYz9PPTm2loHhHg0PQ896kb"}
+2027-01-02 03:19:34,709 ERROR [world-news] generate error: HTTP 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+2027-01-02 03:19:59,335 ERROR [world-news] generate error: empty model content
+2027-01-02 03:20:11,997 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:20:17,193 WARNING [tech-news] no collect provider available
+2027-01-02 03:20:26,610 WARNING [politics] no collect provider available
+2027-01-02 03:20:31,507 WARNING [products] no collect provider available
+2027-01-02 03:20:32,708 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:35:32+00:00 UTC
+2027-01-02 03:20:49,488 ERROR [world-news] select failed: empty model content
+2027-01-02 03:20:49,548 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2027-01-02 03:20:56,193 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:20:59,501 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:21:03,066 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:21:05,739 WARNING [tech-news] no collect provider available
+2027-01-02 03:21:09,532 WARNING [politics] no collect provider available
+2027-01-02 03:21:15,746 WARNING [products] no collect provider available
+2027-01-02 03:21:16,942 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:29:19+00:00 UTC
+2027-01-02 03:21:50,000 ERROR [world-news] select failed: HTTP 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","i
+2027-01-02 03:21:50,060 INFO [world-news] model returned no selection — using heuristic fallback (3)
+2027-01-02 03:21:53,913 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:21:57,134 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:22:00,567 WARNING [world-news] no collect provider for deep-dive
+2027-01-02 03:22:06,948 WARNING [tech-news] no collect provider available
+2027-01-02 03:22:08,467 WARNING [politics] no collect provider available
+2027-01-02 03:22:09,403 WARNING [products] no collect provider available
+2027-01-02 03:22:10,615 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:31:19+00:00 UTC
+2027-01-02 03:23:50,661 WARNING [world-news] no collect provider available
+2027-01-02 03:23:51,742 WARNING [tech-news] no collect provider available
+2027-01-02 03:23:52,632 WARNING [politics] no collect provider available
+2027-01-02 03:23:54,195 WARNING [products] no collect provider available
+2027-01-02 03:23:55,429 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:38:55+00:00 UTC
+2027-01-02 03:23:56,640 WARNING [world-news] no collect provider available
+2027-01-02 03:23:57,609 WARNING [tech-news] no collect provider available
+2027-01-02 03:23:58,648 WARNING [politics] no collect provider available
+2027-01-02 03:23:59,503 WARNING [products] no collect provider available
+2027-01-02 03:24:00,369 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:00+00:00 UTC
+2027-01-02 03:24:01,717 WARNING [world-news] no collect provider available
+2027-01-02 03:24:02,746 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:03,961 WARNING [politics] no collect provider available
+2027-01-02 03:24:04,856 WARNING [products] no collect provider available
+2027-01-02 03:24:05,717 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:05+00:00 UTC
+2027-01-02 03:24:07,032 WARNING [world-news] no collect provider available
+2027-01-02 03:24:07,848 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:08,577 WARNING [politics] no collect provider available
+2027-01-02 03:24:09,338 WARNING [products] no collect provider available
+2027-01-02 03:24:10,209 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:10+00:00 UTC
+2027-01-02 03:24:11,399 WARNING [world-news] no collect provider available
+2027-01-02 03:24:12,355 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:13,236 WARNING [politics] no collect provider available
+2027-01-02 03:24:14,008 WARNING [products] no collect provider available
+2027-01-02 03:24:14,899 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:14+00:00 UTC
+2027-01-02 03:24:15,951 WARNING [world-news] no collect provider available
+2027-01-02 03:24:16,838 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:17,664 WARNING [politics] no collect provider available
+2027-01-02 03:24:18,412 WARNING [products] no collect provider available
+2027-01-02 03:24:19,274 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:19+00:00 UTC
+2027-01-02 03:24:20,445 WARNING [world-news] no collect provider available
+2027-01-02 03:24:21,328 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:22,152 WARNING [politics] no collect provider available
+2027-01-02 03:24:23,108 WARNING [products] no collect provider available
+2027-01-02 03:24:23,957 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:23+00:00 UTC
+2027-01-02 03:24:25,147 WARNING [world-news] no collect provider available
+2027-01-02 03:24:26,051 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:26,930 WARNING [politics] no collect provider available
+2027-01-02 03:24:27,711 WARNING [products] no collect provider available
+2027-01-02 03:24:28,553 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:28+00:00 UTC
+2027-01-02 03:24:29,628 WARNING [world-news] no collect provider available
+2027-01-02 03:24:30,479 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:31,541 WARNING [politics] no collect provider available
+2027-01-02 03:24:32,415 WARNING [products] no collect provider available
+2027-01-02 03:24:33,272 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:33+00:00 UTC
+2027-01-02 03:24:34,589 WARNING [world-news] no collect provider available
+2027-01-02 03:24:35,457 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:36,438 WARNING [politics] no collect provider available
+2027-01-02 03:24:37,269 WARNING [products] no collect provider available
+2027-01-02 03:24:38,122 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:38+00:00 UTC
+2027-01-02 03:24:39,282 WARNING [world-news] no collect provider available
+2027-01-02 03:24:40,933 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:41,961 WARNING [politics] no collect provider available
+2027-01-02 03:24:42,760 WARNING [products] no collect provider available
+2027-01-02 03:24:43,608 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:43+00:00 UTC
+2027-01-02 03:24:45,025 WARNING [world-news] no collect provider available
+2027-01-02 03:24:45,817 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:46,624 WARNING [politics] no collect provider available
+2027-01-02 03:24:47,407 WARNING [products] no collect provider available
+2027-01-02 03:24:48,260 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:48+00:00 UTC
+2027-01-02 03:24:49,403 WARNING [world-news] no collect provider available
+2027-01-02 03:24:50,448 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:51,439 WARNING [politics] no collect provider available
+2027-01-02 03:24:52,264 WARNING [products] no collect provider available
+2027-01-02 03:24:53,116 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:53+00:00 UTC
+2027-01-02 03:24:54,439 WARNING [world-news] no collect provider available
+2027-01-02 03:24:55,527 WARNING [tech-news] no collect provider available
+2027-01-02 03:24:56,537 WARNING [politics] no collect provider available
+2027-01-02 03:24:57,343 WARNING [products] no collect provider available
+2027-01-02 03:24:58,213 INFO collect done: 0 item(s) published — target 10/10, next run ≈ 2027-01-02T03:39:58+00:00 UTC
